@@ -1,0 +1,161 @@
+{
+ "wall_offset": 35,
+ "sizes": {
+  "rime-mephit": 1,
+  "leafguard-sentinel": 1,
+  "frost-wisp": 1,
+  "snow-stalker": 1,
+  "mother-hoarfrost": 1,
+  "frostback-mammoth": 2,
+  "proudtusk": 3
+ },
+ "rooms": {
+  "2": [
+   [
+    "rime-mephit",
+    4
+   ]
+  ],
+  "4": [
+   [
+    "leafguard-sentinel",
+    3
+   ]
+  ],
+  "6": [
+   [
+    "frost-wisp",
+    3
+   ]
+  ],
+  "8": [
+   [
+    "mother-hoarfrost",
+    1
+   ],
+   [
+    "snow-stalker",
+    2
+   ]
+  ],
+  "9": [
+   [
+    "frostback-mammoth",
+    2
+   ]
+  ],
+  "10": [
+   [
+    "snow-stalker",
+    4
+   ]
+  ],
+  "7": [
+   [
+    "proudtusk",
+    1
+   ],
+   [
+    "leafguard-sentinel",
+    1
+   ]
+  ]
+ },
+ "traps": {
+  "11": {
+   "name": "The Silver Coffer",
+   "kind": "container",
+   "object": "the silver coffer in the niche in the middle of the north wall",
+   "save": "con",
+   "dc": 16,
+   "dice": "10d10",
+   "type": "cold",
+   "effect": "restrained",
+   "flavor": "The Silver Coffer: a frost rune under the lid bursts and the cold locks your joints.",
+   "spot": [
+    1.5,
+    0,
+    1,
+    1
+   ]
+  },
+  "10": {
+   "name": "The Groaning Ice",
+   "kind": "hall",
+   "save": "dex",
+   "dc": 15,
+   "dice": "10d10",
+   "type": "bludgeoning",
+   "effect": "prone",
+   "flavor": "The Groaning Ice: the frozen floor of the passage cracks and drops you onto the stones below.",
+   "spot": [
+    3,
+    9,
+    1,
+    1.5
+   ]
+  },
+  "12": {
+   "name": "Frost Jets",
+   "kind": "wall",
+   "save": "con",
+   "dc": 15,
+   "dice": "10d10",
+   "type": "cold",
+   "effect": "restrained",
+   "flavor": "Frost Jets: the leaf nozzles along the south wall hiss and spray freezing mist.",
+   "spot": [
+    0.5,
+    2.5,
+    3,
+    0.5
+   ]
+  },
+  "3": {
+   "name": "Black Ice",
+   "kind": "section",
+   "save": "dex",
+   "dc": 16,
+   "dice": "10d10",
+   "type": "cold",
+   "effect": "prone",
+   "flavor": "Black Ice: the ice before the gate gives way into the freezing cistern beneath.",
+   "spot": [
+    0,
+    0.5,
+    1.5,
+    2
+   ]
+  }
+ },
+ "lights": [
+  [
+   5,
+   "#bfe8ff",
+   25,
+   10
+  ],
+  [
+   6,
+   "#9fc4ff",
+   20,
+   5
+  ],
+  [
+   8,
+   "#ffb46b",
+   30,
+   10
+  ],
+  [
+   7,
+   "#ffe08a",
+   35,
+   15
+  ]
+ ],
+ "entrance": [
+  0.5,
+  0.5
+ ]
+}

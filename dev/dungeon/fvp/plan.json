@@ -1,0 +1,58 @@
+{
+ "code": "5LJS-1",
+ "name": "Frozen Vault of the Proud Leaf",
+ "slug": "frozen-vault-of-the-proud-leaf",
+ "theme": "vault",
+ "seed": 1208202617,
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A lost elven treasure vault of House Proud Leaf, sealed under ice for a thousand years and now the lair of a vain, intelligent mammoth who collects and stuffs trophies: frost-rimed pale stone, gilded leaf-and-vine carvings, hoarfrost and icicles, snowdrifts against the walls, broken elven furniture, tusk-scraped stone, coarse shed mammoth hair, and stuffed trophy creatures on plinths.",
+ "rooms": {
+  "1": {
+   "name": "Hall of the Stuffed Bard",
+   "art": "an elven entry hall turned trophy hall: a stuffed dwarf bard on a low plinth against the west wall holding a fan of rune-covered tarot cards, two smaller stuffed trophy animals (a snow fox, a hare) on plinths, frosted elven benches along the walls, a toppled gilded leaf statue, snowdrifts in the corners."
+  },
+  "2": {
+   "name": "Frostbitten Scriptorium",
+   "art": "an elven scriptorium: frosted writing desks and stools along the walls, toppled shelves of frozen books and scroll cases, ink pots cracked by the cold, a small cold hearth, icicles, scattered frozen pages."
+  },
+  "3": {
+   "name": "The Hoarfrost Gate",
+   "art": "a gate hall: on the west wall a large iron-bound wooden double gate with a leaf crest, a sheet of black ice covering the west part of the floor in front of the gate, a frosted guard bench, a rack of elven spears, a broken lantern, snow drift along the east wall."
+  },
+  "4": {
+   "name": "Sentinel Gallery",
+   "art": "a gallery of elven guardian armor: empty armor stands and weapon racks along the walls, gilded leaf banners frozen stiff, a toppled armor stand, broken leaf-bladed glaives, frost on everything."
+  },
+  "5": {
+   "name": "The Leaf Seal",
+   "art": "a round sanctum: a large round gilded seal shaped like a leaf set into the floor near the west wall over the top of a stairway leading down, four slim elven braziers around the edge with cold blue flame, frost-cracked mosaic, small offerings of frozen flowers."
+  },
+  "6": {
+   "name": "Hall of the Hovering Wand",
+   "art": "a long elven study hall: a slim wand hovering above a small rune circle in the middle of the hall, frosted reading tables and chairs along the walls, shelves of crystal orbs and instruments, scorch marks and frost burst marks on the floor, broken glass."
+  },
+  "7": {
+   "name": "Hall of the Proud Leaf",
+   "art": "the mammoth's lair in a long elven treasure hall: a frost altar of pale stone against the north wall holding a glowing golden leaf relic, a huge nest of furs and straw against the south wall, stuffed trophies on plinths along the east and west walls (a stuffed owlbear, a stuffed white wolf, a stuffed elven knight in armor), one open wooden crate with a small carved figurine inside, scattered gold coins, silver plate and elven treasure, icicles."
+  },
+  "8": {
+   "name": "The Witch's Colonnade",
+   "art": "a long colonnade: a witch's camp in the northwest corner with a bedroll of furs, a small iron cauldron over a crackling fire, hanging bundles of frozen herbs and bones, a tripod, a basket of mushrooms, scattered frosted elven benches, snow drifts between the columns."
+  },
+  "9": {
+   "name": "The Mammoth Pens",
+   "art": "elven stables turned mammoth pens: broken wooden stall partitions along the walls, heaps of frozen hay, a large stone water trough with ice in it, piles of dung and shed brown mammoth hair, a toppled feed cart."
+  },
+  "10": {
+   "name": "The Stalkers' Colonnade",
+   "art": "a long elven colonnade used as a den by white snow cats: nests of torn furs and blankets between the columns, gnawed bones, claw-scratched benches, tufts of white fur, snow drifts along the walls, a frozen fountain basin by the east wall."
+  },
+  "11": {
+   "name": "Gallery of the Coffer",
+   "art": "a small treasure gallery: an elven silver coffer standing in a niche against the middle of the north wall, frozen display cases with broken glass along the walls, scattered silver cups, frost-split portrait frames along the south wall, icicles."
+  },
+  "12": {
+   "name": "The Frozen Guardroom",
+   "art": "an old elven guard room: a row of small bronze leaf-shaped nozzles along the south wall with frost fans spraying out beneath them, a frosted table with cards and cups, stools, a broken weapon rack, a cold brazier, a frozen puddle."
+  }
+ }
+}

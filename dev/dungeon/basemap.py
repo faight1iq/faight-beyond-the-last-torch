@@ -19,6 +19,8 @@ THEMES = {
     "keep": dict(wall_tint=(0.74, 0.73, 0.72), bevel=(150, 146, 140), dust=(118, 110, 98), dust_amt=0.12, rock=(12, 12, 13)),
     "castle": dict(wall_tint=(0.72, 0.72, 0.74), bevel=(150, 150, 156), dust=(120, 116, 110), dust_amt=0.14, rock=(12, 12, 14)),
     # theatre (5LGX-1): dark lacquered wood panelling with a tarnished gilt edge
+    # 5LJS-1: frost colours with the smaller 2.5-ft-grid pillars
+    "vault": dict(wall_tint=(0.62, 0.66, 0.74), bevel=(200, 208, 218), dust=(225, 235, 245), dust_amt=0.12, rock=(16, 17, 20), col_r=0.17),
     "theatre": dict(wall_tint=(0.78, 0.62, 0.58), bevel=(168, 132, 78), dust=(110, 96, 84), dust_amt=0.12, rock=(14, 10, 10), col_r=0.17),
     "sand":  dict(wall_tint=(0.80, 0.72, 0.62), bevel=(196, 170, 132), dust=(214, 186, 140), dust_amt=0.22, rock=(22, 18, 14)),
 }
