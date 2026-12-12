@@ -22,6 +22,10 @@ THEMES = {
     # 5LJS-1: frost colours with the smaller 2.5-ft-grid pillars
     "vault": dict(wall_tint=(0.62, 0.66, 0.74), bevel=(200, 208, 218), dust=(225, 235, 245), dust_amt=0.12, rock=(16, 17, 20), col_r=0.17),
     "theatre": dict(wall_tint=(0.78, 0.62, 0.58), bevel=(168, 132, 78), dust=(110, 96, 84), dust_amt=0.12, rock=(14, 10, 10), col_r=0.17),
+    # 5LJW (Christmas, 2026-12-12): toyshop (wood floor, red brick), krampus (dark flagstone, frosted stone), yule (giant flagstones, frosted stone)
+    "toyshop": dict(wall_tint=(0.86, 0.80, 0.78), bevel=(150, 112, 84), dust=(205, 196, 186), dust_amt=0.06, rock=(14, 10, 9), col_r=0.17),
+    "krampus": dict(wall_tint=(0.70, 0.72, 0.78), bevel=(180, 188, 200), dust=(228, 236, 246), dust_amt=0.14, rock=(10, 10, 12), col_r=0.17),
+    "yule": dict(wall_tint=(0.74, 0.76, 0.82), bevel=(196, 204, 214), dust=(230, 238, 248), dust_amt=0.12, rock=(14, 14, 17), col_r=0.17),
     "sand":  dict(wall_tint=(0.80, 0.72, 0.62), bevel=(196, 170, 132), dust=(214, 186, 140), dust_amt=0.22, rock=(22, 18, 14)),
 }
 

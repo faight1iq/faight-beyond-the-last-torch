@@ -1,0 +1,26 @@
+{
+ "code": "5LJW-2",
+ "name": "Krampus Hollow",
+ "slug": "krampus-hollow",
+ "theme": "krampus",
+ "seed": 1217202603,
+ "override": "Original Christmas adventure (John, 2026-12-12). Only the Watabou layout is used; its title, story and notes are replaced.",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. The lair of Krampus, the horned Yule demon, in black stone cellars under a frozen pine forest: rusted iron chains, old sleigh bells, bundles of birch switches tied with red ribbon, lumps of coal, wicker baskets, frost and small snow drifts, black iron candle stands, dark wood.",
+ "rooms": {
+  "1": {"name": "The Bell Hall", "art": "an entry hall: strings of rusted sleigh bells hanging from iron hooks along the walls, a coal scuttle, a toppled wicker basket, chains bolted to the walls, a small snow drift blown in by the door."},
+  "2": {"name": "The Coal Store", "art": "a coal store: heaps of black coal against the walls, coal shovels and buckets, sacks of coal, a small brazier of glowing coals, black soot on the floor near the heaps."},
+  "3": {"name": "The Switch Gallery", "art": "a narrow drying gallery: racks of birch switch bundles tied with red ribbon along both long walls, a cutting bench with a hatchet, loose birch twigs scattered on the floor."},
+  "4": {"name": "The Chain Kennel", "art": "a kennel for demon hounds: straw bedding heaps, heavy chains running from iron rings on the walls, gnawed bones, two iron water troughs, a broken collar with bells."},
+  "5": {"name": "The Stocking Hall", "art": "a hall of stockings: rows of red and white stockings stuffed with coal hung from iron hooks along the north wall, a long table with ledgers and an inkpot, a stool, a coal bucket."},
+  "6": {"name": "The Sack Room", "art": "a storeroom of huge empty burlap sacks piled along the walls, coils of rope, a big iron weighing scale, a rack of wicker baskets, a chopping block."},
+  "7": {"name": "The Toy Pyre", "art": "a small room with a heap of confiscated wooden toys piled in the middle of the north wall ready to burn, an unlit iron brazier, scattered toy soldiers and dolls, a bucket of lamp oil."},
+  "8": {"name": "The Bell Antechamber", "art": "a small antechamber: two thick bell ropes hanging down along the east wall, a tarnished brass gong on a stand, polished black flagstones with small bells set into them in the middle of the floor, iron candle stands in the corners."},
+  "9": {"name": "The Chain Colonnade", "art": "a pillared hall: chains hanging between the stone columns, black iron lanterns, piles of coal sacks along the walls, a broken sleigh runner, frost on everything."},
+  "10": {"name": "The Ledger Room", "art": "a scriptorium of the naughty: small writing desks with ledgers and quills between the columns, tall shelves of books along the walls, candles, an iron strongbox against the north wall, ink spills."},
+  "11": {"name": "Belsnickel's Den", "art": "a den between stone columns: a nest of furs and pelts, an iron cooking pot over a small fire, a rack of clubs and birch switches, a stool made from a stump, gnawed bones, a big sack."},
+  "12": {"name": "The Cold Pantry", "art": "a frozen pantry: hanging dried sausages and smoked hams on hooks along the walls, frost-covered barrels and crates, shelves of jars, sacks of grain, icicles."},
+  "13": {"name": "The Cages", "art": "a holding room: four big wicker cages along the walls with straw on their floors, empty and open, a bench, a bucket and ladle, a lantern on a hook, blankets."},
+  "14": {"name": "The Coal Chute", "art": "the bottom of an old coal chute: a huge heap of coal sliding down from the north wall, a broken wooden chute, scattered coal lumps across the north half of the floor, a shovel."},
+  "15": {"name": "Krampus's Throne", "art": "a throne room: a throne of black antlers and chains against the north wall, a tall iron lectern in the middle of the south wall holding a huge open glowing red book, a huge wicker basket, two iron braziers with red coals, birch switch bundles, scattered coal and gold coins."}
+ }
+}

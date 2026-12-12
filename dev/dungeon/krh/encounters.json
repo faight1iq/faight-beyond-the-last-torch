@@ -1,0 +1,21 @@
+{
+ "wall_offset": 35,
+ "sizes": {"coal-imp": 1, "birch-switch-blight": 1, "chain-hound": 1, "belsnickel": 2, "krampus": 2},
+ "rooms": {
+  "2": [["coal-imp", 5]],
+  "3": [["birch-switch-blight", 3]],
+  "4": [["chain-hound", 3], ["coal-imp", 1]],
+  "9": [["birch-switch-blight", 2], ["coal-imp", 2]],
+  "11": [["belsnickel", 1], ["chain-hound", 2]],
+  "12": [["belsnickel", 2]],
+  "15": [["krampus", 1], ["coal-imp", 2]]
+ },
+ "traps": {
+  "5": {"name": "Burning Stockings", "kind": "wall", "save": "dex", "dc": 15, "dice": "10d10", "type": "fire", "effect": "blinded", "flavor": "Burning Stockings: the coal-stuffed stockings along the north wall burst, spraying burning coal and soot.", "spot": [0, 0, 3, 0.5]},
+  "7": {"name": "The Toy Pyre", "kind": "container", "object": "the heap of confiscated toys against the middle of the north wall", "save": "dex", "dc": 16, "dice": "10d10", "type": "fire", "effect": "", "flavor": "The Toy Pyre: the oil-soaked heap of toys bursts into roaring flame.", "spot": [1, 0, 1, 1.5]},
+  "8": {"name": "The Bell Floor", "kind": "section", "save": "con", "dc": 16, "dice": "10d10", "type": "thunder", "effect": "deafened", "flavor": "The Bell Floor: the bells under the flagstones ring all at once in a crushing peal.", "spot": [0.5, 0.5, 2, 2]},
+  "14": {"name": "Coal Slide", "kind": "section", "save": "str", "dc": 15, "dice": "10d10", "type": "bludgeoning", "effect": "restrained", "flavor": "Coal Slide: the hopper in the ceiling gives way and an avalanche of coal buries you.", "spot": [0, 0, 3, 1.5]}
+ },
+ "lights": [[15, "#ff5a3a", 35, 10], [13, "#ffc070", 15, 5], [10, "#ffd080", 15, 5], [2, "#ff8040", 15, 5]],
+ "entrance": [0.5, 0.5]
+}

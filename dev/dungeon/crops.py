@@ -20,18 +20,22 @@ TPL = ("Create an image, square, exactly the same framing as this image. This is
        "Muted, desaturated colors; even neutral light from directly above; no colored light pools. Clean CG look, not hand-painted. No text, no grid.")
 
 
-# True-scale sizes (5LH8-1 lesson): tokens fill a 2.5-ft grid square, so a standing person is ~0.45 of a 5-ft square.
-SIZES = ("Draw everything at true real-world scale; objects are SMALL compared with the room. One 5-foot floor square is {p5} pixels, so: "
-         "a standing person seen from above is about {a} pixels across; a chair {b}; a table {c} by {d}; a bed or bedroll {c} by {d}; "
-         "a sarcophagus or stone coffin {c} by {e}; a chest {c} by {f}; a barrel, urn or pot {f}; a statue {c}; a person lying down {g} by {d}. "
-         "Nothing is larger than these sizes. Leave most of the floor open. Use many small objects (a dozen or more), mostly along the walls. ")
+# Size standard (John, 2026-12-12), in 2.5-ft grid squares (one square = half a 5-ft square = {sq} px):
+# standing person 1 square; body lying down 2 to 2.5 squares long; chair 1 square; bed 2 x 3 squares.
+# The other objects follow the same scale.
+SIZES = ("Draw everything at true real-world scale. One grid square (2.5 feet) is {sq} pixels; the room is mostly open floor. Sizes seen from above: "
+         "a standing person is 1 square ({sq} px across); a chair 1 square ({sq} px); a bed 2 by 3 squares ({s2} by {s3} px); "
+         "a body or person lying down 1 square wide and 2 to 2.5 squares long ({sq} by {s2}-{s25} px); a table 2 by 3 squares ({s2} by {s3} px); "
+         "a chest 1 by 1.5 squares ({sq} by {s15} px); a barrel, urn or pot 1 square ({sq} px); a statue 1 square ({sq} px); "
+         "a sarcophagus or stone coffin 1.5 by 3 squares ({s15} by {s3} px). "
+         "Nothing is larger than these sizes. Use many small objects (a dozen or more), mostly along the walls. ")
 STRICT = ("STRICT: the output must be pixel-aligned with the input: same size, same scale, no zoom, no crop, no reframing. Every wall stays exactly "
           "where it is in the input. Do not draw any new walls, borders, kerbs or ledges inside the room; objects stand directly on the magenta floor. ")
 
 
 def sizes(p5):
-    r = lambda f: round(p5 * f)
-    return SIZES.format(p5=p5, a=r(0.45), b=r(0.35), c=r(0.6), d=r(1.2), e=r(1.3), f=r(0.4), g=r(0.5))
+    q = p5 / 2; r = lambda f: round(q * f)
+    return SIZES.format(sq=r(1), s15=r(1.5), s2=r(2), s25=r(2.5), s3=r(3))
 
 
 WALLS = ("The stone blocks around the floor are wall tops and the near-black is solid rock: keep them exactly as they are; "

@@ -1,0 +1,26 @@
+{
+ "code": "5LJW-1",
+ "name": "The Toymaker's Undercroft",
+ "slug": "the-toymakers-undercroft",
+ "theme": "toyshop",
+ "seed": 1216202603,
+ "override": "Original Christmas adventure (John, 2026-12-12). Only the Watabou layout is used; its title, story and notes are replaced.",
+ "prompt_style": "Objects are modeled 3D assets from a modern fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A magical toymaker's workshop under a mountain at Christmas, now overrun by its own clockwork toys: warm wooden workbenches, red and green paint, brass gears and springs, wrapped presents with ribbon bows, pine garlands with small red berries, candy canes, toy soldiers, wood shavings, scattered toy parts.",
+ "rooms": {
+  "1": {"name": "The Grand Showroom", "art": "the toymaker's showroom: toy display shelves and glass cases along the walls holding dolls, drums, rocking horses and toy ships, pine garlands with red bows along the walls, a few small piles of wrapped presents, a toppled display stand, a small decorated Christmas tree in one corner, toy soldiers knocked over on the floor."},
+  "2": {"name": "The Paint Shop", "art": "a toy paint shop: long painting tables along the north and south walls covered in paint pots and brushes, drying racks of half-painted tin soldiers, a spilled pot of red paint, stools, crates of unpainted toys."},
+  "3": {"name": "The Carving Hall", "art": "a woodcarving hall: carving benches and foot-powered lathes along the walls, blocks of pine wood, half-carved rocking horses and nutcracker blanks, piles of wood shavings, a rack of chisels and saws."},
+  "4": {"name": "The Gingerbread Kitchen", "art": "a big bakery kitchen: brick bread ovens along the south wall, a long flour-dusted table with gingerbread trays, sacks of flour, barrels of icing and molasses, a rack of cooling gingerbread men, a large mixing bowl, broken gingerbread crumbs."},
+  "5": {"name": "The Spring Works", "art": "a clockwork workshop: workbenches along the walls covered with brass gears, coiled springs and tools, open crates of painted jack-in-the-box cases, a hand-cranked press, a barrel of loose springs, scattered gears."},
+  "6": {"name": "The Wrapping Room", "art": "a gift wrapping room: tables along the walls with spools of red and green ribbon and rolls of wrapping paper, tall stacks of wrapped presents in the corners, a small wooden sleigh-shaped cart loaded with gifts, scissors and torn paper on the floor."},
+  "7": {"name": "The Music Box Salon", "art": "a dance salon: a low wooden stage against the north wall, a ballet barre along the east wall, a tall dressing mirror, shelves of music boxes and a gramophone, a few chairs, scattered sheet music and ribbons."},
+  "8": {"name": "The Toymaker's Study", "art": "the toymaker's private study: a writing desk with blueprints and a candle, bookshelves along the north wall, a cold stone fireplace against the east wall with three stockings hung on it, a worn armchair, a small cot, a chest at the foot of the cot."},
+  "9": {"name": "The Clock Gallery", "art": "a gallery of clocks: cuckoo clocks and small grandfather clocks along the west and east walls, a display stand of pocket watches, a workbench with clock parts, brass pendulums, a dusty rug."},
+  "10": {"name": "The Elves' Bunkroom", "art": "a small bunkroom for elf workers: small wooden bunk beds along the walls, tiny stockings hanging from the bunks, little boots and pointed caps on the floor, a small table with cups, a toppled stool."},
+  "11": {"name": "The Toy Train Depot", "art": "a toy train room: a loop of small toy railway track filling the middle of the room with a little clockwork train engine and two cars on it, a tiny toy station, crates of track pieces along the walls, a workbench."},
+  "12": {"name": "Hall of the Nutcracker King", "art": "a throne hall: a large wooden throne of a giant nutcracker on a low dais against the south wall, a huge brass clockwork mainspring with a wind-up key standing beside the throne, red and gold banners along the walls, toy soldier sentry boxes along the walls, scattered walnut shells."},
+  "13": {"name": "The Gift Vault", "art": "a small vault: one large gift box wrapped in gold paper with a big red bow standing against the middle of the east wall, a few smaller presents, a scattering of gold coins, a stand of candles."},
+  "14": {"name": "The Key Shrine", "art": "a small shrine: a stone pedestal against the middle of the west wall holding a large candy-cane key, small glass ornaments hung around it, two candle stands, a little bench."},
+  "15": {"name": "The Sugar Cellar", "art": "a candy cellar: copper candy vats and a cooling table along the walls, barrels of syrup and sacks of sugar, racks of candy canes, a sheet of thin cracked sugar glass covering the south half of the floor, sticky spills."}
+ }
+}

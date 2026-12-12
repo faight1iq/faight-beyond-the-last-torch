@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "name": "The Frost Gate",
+  "read": "Snow has blown in through the black doors of this cold stone entry. Iron braziers of glowing coals burn in the alcove beyond the north doors. A great drinking horn is mounted on each of the west and east walls above furs and barrels. A wooden sled lies toppled on its side in the southeast quarter of the room, half covered by a fur, and a big cask, a kettle and more furs fill the southeast corner. Sacks, a small table with bread and a barrel stand along the west half of the south wall.",
+  "notes": "<p>Where the party comes in, through the black doors in the mountainside. The north doors open on a shallow alcove where the giants knock the snow from their boots.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> double door (the mountainside), The Guard Post (2, door), Hall of the Iron Door (3, door).</p>"
+ },
+ {
+  "n": 2,
+  "name": "The Guard Post",
+  "read": "A long bench heaped with furs and two drinking horns runs along the north wall of this guard post, with a rack of spears in the northwest corner and an iron brazier of coals near the northeast corner beside a stack of firewood and a neat pyramid of snowballs. Barrels, a chest and a coil of rope stand in the southwest corner, a low chest and fur rugs line the south wall, and a barrel and a chest sit in the southeast corner. Four hulking figures of packed snow stand facing the doors.",
+  "notes": "<p>The guard post. The snowmen stand where they were raised, facing the doors.</p><p><strong>Encounter:</strong> 4 <strong>Snowman Sentry</strong> guardians. They attack anyone who is not a frost giant, and fight until destroyed.</p><p><strong>Treasure:</strong> a <strong>Potion of Healing</strong>, taken from a Kettlemere peddler, in the chest in the southwest corner.</p><p><strong>Exits:</strong> The Frost Gate (1, door), The East Crossing (4, archway).</p>"
+ },
+ {
+  "n": 3,
+  "name": "Hall of the Iron Door",
+  "read": "A row of huge icicles hangs from the north wall of this hall over barrels, crates and a great drinking horn on a stand, between two banners stitched with white snowflakes. Iron braziers of coals burn in the northwest and northeast corners. Along the south wall, four heavy fur cloaks hang from iron hooks beside a pair of fur boots, a chest and a barrel. An iron-bound door stands shut in the west wall.",
+  "notes": "<p>The antechamber of the west wing. The iron door in the west wall is locked; the <strong>Golden Key</strong> from the Gift Hoard (7) opens it.</p><p>No encounter.</p><h3>Trap: Icicle Row</h3><ul><li><strong>Trigger:</strong> a creature walks along the strip along the north wall, 5 feet deep and 15 feet long.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) notices that the icicles along the north wall have been scored at the root so they hang by a thread, and that the floor under them is pocked with old impact holes.</li><li><strong>Effect:</strong> DC 15 Dexterity saving throw [[/save dex 15]]; [[/damage 10d10 piercing]] on a failure, half on a success. The great icicles along the north wall snap and come down like spears, pinning you to the floor. On a failure the creature also has the Restrained condition until the end of its next turn.</li><li><strong>Disarm or avoid:</strong> Knock the icicles down from a distance first (any bludgeoning attack against AC 10 drops the whole row), or keep to the south half of the room.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success). Re-enable the tile to reset the trap.</li></ul><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> The Frost Gate (1, door), The West Crossing (5, locked door).</p>"
+ },
+ {
+  "n": 4,
+  "name": "The East Crossing",
+  "read": "Most of this crossing hall is bare stone. Along the east wall hang two frost-stiff tapestries of giants hunting bears and mammoths, and between them a carved wooden bear stands on its hind legs. Barrels, a brazier, pots and a fur rug crowd the rest of the east wall.",
+  "notes": "<p>A crossing hall between the gate, the kennels and the hoard. The wolves in the kennels (6) hear any fight here.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> The Guard Post (2, archway), The Gift Hoard (7, open passage), The Wolf Kennels (6, open passage).</p>"
+ },
+ {
+  "n": 5,
+  "name": "The West Crossing",
+  "read": "A tapestry of snowy mountains hangs on the west wall of this crossing hall above barrels, a fur rug and a pair of drinking horns. A low table with a drinking horn and a long fur rug lie along the south wall. In the southeast corner a round shield as tall as a man leans on a wooden stand.",
+  "notes": "<p>The crossing hall of the west wing.</p><p><strong>Encounter:</strong> 2 <strong>Snowman Sentry</strong> guardians and 1 <strong>Winter Wolf</strong>. The wolf howls when it first takes damage; the reavers in the Huscarls' Hall (8) come in 2 rounds.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> Hall of the Iron Door (3, locked door), The Brewhouse (9, open passage), The Huscarls' Hall (8, open passage).</p>"
+ },
+ {
+  "n": 6,
+  "name": "The Wolf Kennels",
+  "read": "Heaps of straw and furs lie along the west wall of these kennels between low wooden pens, with iron chains and collars bolted to the stone above them. Gnawed bones are scattered across the floor. A long iron trough of frozen water stands against the east wall, and barrels, a drinking horn and more straw line the south wall. Three great white wolves lift their heads from the straw.",
+  "notes": "<p>The kennels of the Jarl's wolves.</p><p><strong>Encounter:</strong> 2 <strong>Winter Wolf</strong>s and 1 <strong>Snowman Sentry</strong> set to keep them in. The wolves fight until one falls, then the other flees up the stair to the Cat's Den (14).</p><p><strong>Treasure:</strong> a <strong>Potion of Healing</strong> in a dead traveler's pack among the bones.</p><p><strong>Exits:</strong> The East Crossing (4, open passage), The Low Stair (10, door; two passages).</p>"
+ },
+ {
+  "n": 7,
+  "name": "The Gift Hoard",
+  "read": "Stolen Yule gifts are heaped along every wall of this hoard: wrapped presents tied with ribbon, pots spilling gold coins, baskets of coins, a crate of stuffed toy bears and a few barrels and drinking horns. A wooden sled with a broken runner lies near the northeast corner beside a heap of furs and a set of antlers. Against the middle of the north wall stands an iron-bound chest, its lock plate glittering with rime.",
+  "notes": "<p>The hoard of gifts stolen from the Kettlemere Yule market: toys, shawls, cakes and casks, all still wrapped. The townsfolk would be overjoyed to see them back. The Jarl keeps his own chest here, trapped with a frost rune.</p><p>No encounter.</p><h3>Trap: The Jarl's Chest</h3><ul><li><strong>Trigger:</strong> a creature opens or touches the iron-bound chest against the middle of the north wall (the 5 by 10 ft area in front of the chest).</li><li><strong>Find:</strong> DC 16 Intelligence (Investigation) notices the frost rune scratched into the lock plate, glittering with rime.</li><li><strong>Effect:</strong> DC 16 Constitution saving throw [[/save con 16]]; [[/damage 10d10 cold]] on a failure, half on a success. A frost rune on the lock flares and freezes you where you stand. On a failure the creature also has the Restrained condition until the end of its next turn.</li><li><strong>Disarm or avoid:</strong> Scratch out the rune with a blade from the side (DC 16 Dexterity with thieves' tools), dispel it (DC 13), or open the lid with a pole from outside the area.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success). Re-enable the tile to reset the trap.</li></ul><p><strong>Treasure:</strong> in the Jarl's chest: the <strong>Golden Key</strong>, which opens the locked door between rooms 3 and 5, 400 gp, and the <strong>Everwarm Mittens</strong>.</p><p><strong>Exits:</strong> The East Crossing (4, open passage).</p>"
+ },
+ {
+  "n": 8,
+  "name": "The Huscarls' Hall",
+  "read": "Three beds piled with furs stand along the east wall of this sleeping hall, and battle axes, hanging furs and two chests line the north wall. A long low table with benches runs down the middle of the room, scattered with drinking horns and dice. A cold stone hearth sits against the south wall between barrels and sacks. Two frost giants sprawl at the table, arguing over a half-eaten cake.",
+  "notes": "<p>The sleeping hall of the Jarl's huscarls.</p><p><strong>Encounter:</strong> 2 <strong>Frost Giant Reaver</strong>s, half drunk and arguing over a stolen cake at the long table. They can be bargained with (see the overview).</p><p><strong>Treasure:</strong> the <strong>Gauntlets of Ogre Power</strong>, worn by the smaller reaver as a bracelet, and 300 gp in the reavers' dice pot.</p><p><strong>Exits:</strong> The West Crossing (5, open passage), The Great Feast Hall (11, door).</p>"
+ },
+ {
+  "n": 9,
+  "name": "The Brewhouse",
+  "read": "Three huge wooden vats of mead stand along the north wall of this brewhouse, their taps dripping golden puddles across the floor in front of them. In the northeast corner a mash cauldron bubbles over a small fire beside sacks of grain and a long ladle. A table of drinking horns, barrels and hanging pelts line the east wall, and barrels and crates stand in the southwest and southeast corners.",
+  "notes": "<p>The brewhouse, where the giants' Yule mead is brewed in vats as big as cottages.</p><p>No encounter.</p><h3>Trap: Mead Flood</h3><ul><li><strong>Trigger:</strong> a creature enters the north half of the room in front of the vats.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) notices that the iron hoops on the vats are straining and split, and that mead is seeping across the floor in front of them.</li><li><strong>Effect:</strong> DC 15 Dexterity saving throw [[/save dex 15]]; [[/damage 10d10 bludgeoning]] on a failure, half on a success. The great vats burst their hoops and a wave of freezing mead and staves sweeps the floor. On a failure the creature also has the Prone condition until the end of its next turn.</li><li><strong>Disarm or avoid:</strong> Brace the vats with planks (DC 15 Strength (Athletics), one minute), or open a vat's tap from the side to drain it slowly.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success). Re-enable the tile to reset the trap.</li></ul><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> The West Crossing (5, open passage), The Jarl's Kitchen (12, door).</p>"
+ },
+ {
+  "n": 10,
+  "name": "The Low Stair",
+  "read": "A lantern hangs on a hook by the west wall of this landing above a coil of rope, a fur, a chest and a few pots. Against the east wall stand a small table with a drinking horn, a stool, barrels and an iron brazier. Passages lead off to the south and a stair climbs to the north and east.",
+  "notes": "<p>A landing where two passages from the kennels meet the stair that climbs to the Cat's Den.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> The Wolf Kennels (6, door; two passages), The High Stair (13, open passage), The Cat's Den (14, stairs up).</p>"
+ },
+ {
+  "n": 11,
+  "name": "The Great Feast Hall",
+  "read": "A huge stone hearth stands against the middle of the west wall of this feast hall, mounted with antlers and wound with pine, and in it burns an enormous Yule log, roaring and spitting sparks. A long feast table runs down the middle of the hall, set with chairs, platters, bread, drinking horns and a whole roasted boar. At its north end stands a throne of antlers and furs between two burning braziers. Smaller tables of food stand in the northeast, southwest and southeast corners beside barrels, and pine garlands with red ribbons hang on the north and south walls. A frost giant in a crown of holly and iron rises from the throne, and a great white wolf rises beside him.",
+  "notes": "<p>The feast hall, where the Jarl keeps his Yule. The passage in the south wall runs down to the Yule Shrine (15).</p><p><strong>Encounter:</strong> <strong>Jarl Hrimgrim, the Yule Giant</strong> and 1 <strong>Winter Wolf</strong>. While the Yule log burns, the Jarl has Epic Boss Resistance (see the overview). He offers to trade Ilse for a worthy gift before he fights.</p><h3>Trap: Avalanche Passage</h3><ul><li><strong>Trigger:</strong> a creature enters 15 feet of the passage south of the feast hall, its full width.</li><li><strong>Find:</strong> DC 16 Wisdom (Perception) notices fresh snow dust sifting from cracks in the passage ceiling, and that the snow overhead is packed into a hanging shelf held by a single wedged beam.</li><li><strong>Effect:</strong> DC 16 Dexterity saving throw [[/save dex 16]]; [[/damage 10d10 cold]] on a failure, half on a success. The packed snow on the passage ceiling gives way and buries you. On a failure the creature also has the Prone condition until the end of its next turn.</li><li><strong>Disarm or avoid:</strong> Knock the beam loose with a pole or a ranged attack from outside the area to bring the snow down harmlessly, or climb along the passage wall (DC 16 Strength (Athletics)).</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success). Re-enable the tile to reset the trap.</li></ul><p><strong>Treasure:</strong> the <strong>Belt of Hill Giant Strength</strong>, which the Jarl wears as an arm ring, and 700 gp in the biggest drinking horn on the feast table.</p><p><strong>Exits:</strong> The Huscarls' Hall (8, door), The Jarl's Kitchen (12, door), The Yule Shrine (15, passage).</p>"
+ },
+ {
+  "n": 12,
+  "name": "The Jarl's Kitchen",
+  "read": "Hams and sausages hang in a row along the north wall of this kitchen, and in front of them a whole boar turns on a spit over a ring-walled fire pit. An iron cauldron of stew bubbles in the northeast corner beside a rack of knives. Two wooden cages stand against the east wall, one on either side of the door. Along the west wall are a table of fish, tubs of pickled fish and a toppled barrel, and in the southeast corner a cleaver is buried in a chopping block beside baskets of bones. A frost giant in a stained apron looks up from the block, and two enormous black cats look up from the scraps.",
+  "notes": "<p>The kitchen, where the Jarl's Yule feast is being cooked. <strong>Ilse</strong>, the goose girl of Kettlemere, is shut in a wooden cage, waiting to be roasted. She is scared but sharp: she knows about the Yule log oath (she heard the Jarl boast of it) and that a Yule Cat will spare anyone who gives it new clothes.</p><p><strong>Encounter:</strong> 1 <strong>Frost Giant Reaver</strong> working as cook and 2 <strong>Yule Cat</strong>s begging for scraps. The cats leave anyone who gives them a new garment alone.</p><p><strong>Treasure:</strong> the <strong>Ring of Warmth</strong>, hung on the reaver's apron string, and a <strong>Potion of Healing</strong> in Ilse's apron pocket.</p><p><strong>Exits:</strong> The Brewhouse (9, door), The Great Feast Hall (11, door).</p>"
+ },
+ {
+  "n": 13,
+  "name": "The High Stair",
+  "read": "A stone stair climbs up out of this landing through the middle of the north wall, its edges hung with icicles. A frozen blue banner with a white snowflake hangs beside it, and a lantern burns on a hook between them. A big barrel, a crate and a drinking horn stand in the northwest corner, fur rugs lie along the west wall, and a small bench sits by the east wall.",
+  "notes": "<p>A landing between the lower stair and the Cat's Den.</p><p>No encounter.</p><p><strong>Treasure:</strong> none.</p><p><strong>Exits:</strong> The Low Stair (10, open passage), The Cat's Den (14, archway).</p>"
+ },
+ {
+  "n": 14,
+  "name": "The Cat's Den",
+  "read": "A huge nest of torn cloaks, scarves, blankets and furs fills the southeast corner of this den, littered with bones and the skull of some horned beast, and claw marks score the walls around it. A low table with drinking horns stands against the middle of the north wall under a set of antlers, with baskets on either side. Barrels, furs and pots line the west and east walls, and snow has drifted into every corner. Three enormous black cats with glowing yellow eyes uncurl from the nest.",
+  "notes": "<p>The den of the Yule Cats, where they drag the clothes of those they catch.</p><p><strong>Encounter:</strong> 3 <strong>Yule Cat</strong>s. Each cat that is given a new garment stops fighting and lies down.</p><p><strong>Treasure:</strong> a <strong>Potion of Climbing</strong> and the <strong>Yule Candle</strong>, both buried among the torn clothes of the nest in the southeast corner.</p><p><strong>Exits:</strong> The High Stair (13, archway), The Low Stair (10, stairs down).</p>"
+ },
+ {
+  "n": 15,
+  "name": "The Yule Shrine",
+  "read": "This small round shrine is hung with pine wreaths. Against the north wall stands an altar of packed snow and ice, lit with candles and heaped with frozen offerings of bread and apples, with a pale blue stone set in its top. Barrels, pots and a crate stand on either side of it. A bench with a drinking horn and a fur rug stand in the southwest, barrels and a horn lie by the south wall, and a stair leads down through the east wall.",
+  "notes": "<p>The Jarl's Yule shrine, where he swore his oath. The stair in the east wall leads down into the roots of the mountain; it stays closed in this adventure.</p><p>No encounter.</p><p><strong>Treasure:</strong> the <strong>Elemental Gem (Blue Sapphire)</strong>, the pale blue offering stone set in the top of the snow altar.</p><p><strong>Exits:</strong> The Great Feast Hall (11, passage), stairs down (closed).</p>"
+ }
+]

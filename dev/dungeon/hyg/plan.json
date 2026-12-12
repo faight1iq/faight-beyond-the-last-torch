@@ -1,0 +1,26 @@
+{
+ "code": "5LJW-3",
+ "name": "Hall of the Yule Giant",
+ "slug": "hall-of-the-yule-giant",
+ "theme": "yule",
+ "seed": 1219202603,
+ "override": "Original Christmas adventure (John, 2026-12-12). Only the Watabou layout is used (its water removed); its title, story and notes are replaced.",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. The mountain hall of a frost giant jarl at Yule: rough grey stone, frost and snow drifts, furs and pelts, iron-bound oak, giant-sized drinking horns and barrels, holly and pine boughs, red Yule ribbons, iron braziers.",
+ "rooms": {
+  "1": {"name": "The Frost Gate", "art": "an entry hall: a toppled wooden sled, icicles along the walls, a pair of huge ox horns mounted on the north wall, snow drifts by the doors, a rack of giant snowshoes."},
+  "2": {"name": "The Guard Post", "art": "a guard post: a long giant-sized bench along the north wall, a weapon rack of huge spears, an iron brazier, a stack of firewood, a pile of snowballs."},
+  "3": {"name": "Hall of the Iron Door", "art": "an antechamber: a row of huge icicles hanging from the north wall, iron cloak hooks with giant fur cloaks along the south wall, a pair of giant boots, scattered snow."},
+  "4": {"name": "The East Crossing", "art": "a crossing hall: frost-stiff tapestries of giants hunting on the walls, two iron braziers, a carved wooden bear statue, pine boughs with red ribbons."},
+  "5": {"name": "The West Crossing", "art": "a crossing hall: frost-stiff tapestries on the walls, a giant shield on a stand, a rack of giant spears, a brazier, holly boughs."},
+  "6": {"name": "The Wolf Kennels", "art": "kennels: heaps of straw and furs along the walls, iron chains with collars, gnawed giant bones, a trough of frozen water, wolf tracks in the frost."},
+  "7": {"name": "The Gift Hoard", "art": "a hoard of stolen Yule gifts: heaps of wrapped presents and toys along the walls, an iron-bound chest standing against the middle of the north wall, sacks of coins, a broken sleigh."},
+  "8": {"name": "The Huscarls' Hall", "art": "a giants' sleeping hall: giant-sized beds of furs along the walls, mead barrels, a long low table with drinking horns, hanging axes, a cold hearth."},
+  "9": {"name": "The Brewhouse", "art": "a brewhouse: three huge wooden mead vats along the north wall, a mash tun over a small fire, barrels and sacks of grain, a giant ladle, sticky spills on the floor."},
+  "10": {"name": "The Low Stair", "art": "a stair landing: worn stone steps, frozen puddles, a lantern on a hook, a coil of rope."},
+  "11": {"name": "The Great Feast Hall", "art": "a giant feast hall: a huge stone hearth against the middle of the west wall with a great burning Yule log, a long giant feast table with platters, drinking horns and a roasted boar, a giant throne of antlers and furs at the north end of the table, pine boughs and red ribbons, a few smaller tables."},
+  "12": {"name": "The Jarl's Kitchen", "art": "a giant kitchen: a huge roasting spit over a fire pit, an iron cauldron, hanging hams and sausages, wooden cages along the east wall, barrels of pickled fish, a giant cleaver on a chopping block."},
+  "13": {"name": "The High Stair", "art": "a stair landing: worn stone steps, icicles, a frozen banner, a lantern."},
+  "14": {"name": "The Cat's Den", "art": "a den of the Yule Cat: a huge nest of torn clothes, scarves and blankets in one corner, gnawed bones, claw marks on the walls, scattered single mittens and boots, snow drifts."},
+  "15": {"name": "The Yule Shrine", "art": "a small round shrine: an altar of packed snow and ice with candles, pine wreaths on the walls, frozen offerings of bread and apples, a small stair down on the east side."}
+ }
+}

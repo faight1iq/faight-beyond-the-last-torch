@@ -1,0 +1,21 @@
+{
+ "wall_offset": 35,
+ "sizes": {"snowman-sentry": 2, "yule-cat": 2, "winter-wolf": 2, "frost-giant-reaver": 3, "jarl-hrimgrim": 3},
+ "rooms": {
+  "2": [["snowman-sentry", 4]],
+  "14": [["yule-cat", 3]],
+  "6": [["winter-wolf", 2], ["snowman-sentry", 1]],
+  "5": [["snowman-sentry", 2], ["winter-wolf", 1]],
+  "8": [["frost-giant-reaver", 2]],
+  "12": [["frost-giant-reaver", 1], ["yule-cat", 2]],
+  "11": [["jarl-hrimgrim", 1], ["winter-wolf", 1]]
+ },
+ "traps": {
+  "7": {"name": "The Jarl's Chest", "kind": "container", "object": "the iron-bound chest against the middle of the north wall", "save": "con", "dc": 16, "dice": "10d10", "type": "cold", "effect": "restrained", "flavor": "The Jarl's Chest: a frost rune on the lock flares and freezes you where you stand.", "spot": [2, 0, 1, 1.5]},
+  "9": {"name": "Mead Flood", "kind": "section", "save": "dex", "dc": 15, "dice": "10d10", "type": "bludgeoning", "effect": "prone", "flavor": "Mead Flood: the great vats burst their hoops and a wave of freezing mead and staves sweeps the floor.", "spot": [0, 0, 5, 2.5]},
+  "3": {"name": "Icicle Row", "kind": "wall", "save": "dex", "dc": 15, "dice": "10d10", "type": "piercing", "effect": "restrained", "flavor": "Icicle Row: the great icicles along the north wall snap and come down like spears, pinning you to the floor.", "spot": [0, 0, 3, 0.5]},
+  "11": {"name": "Avalanche Passage", "kind": "hall", "save": "dex", "dc": 16, "dice": "10d10", "type": "cold", "effect": "prone", "flavor": "Avalanche Passage: the packed snow on the passage ceiling gives way and buries you.", "spot": [4, 8.5, 1, 2]}
+ },
+ "lights": [[11, "#ff9a4a", 40, 15], [12, "#ff8a3a", 30, 10], [9, "#ffb060", 20, 5], [15, "#bfe8ff", 20, 5]],
+ "entrance": [0.5, 4.5]
+}

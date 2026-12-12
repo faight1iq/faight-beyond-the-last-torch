@@ -1,0 +1,21 @@
+{
+ "wall_offset": 35,
+ "sizes": {"tin-soldier": 1, "jack-in-the-box": 1, "clockwork-ballerina": 1, "gingerbread-brute": 2, "the-nutcracker-king": 3},
+ "rooms": {
+  "1": [["tin-soldier", 4]],
+  "3": [["clockwork-ballerina", 1], ["tin-soldier", 3]],
+  "5": [["jack-in-the-box", 4]],
+  "6": [["jack-in-the-box", 2], ["tin-soldier", 2]],
+  "7": [["clockwork-ballerina", 3]],
+  "4": [["gingerbread-brute", 2]],
+  "12": [["the-nutcracker-king", 1], ["clockwork-ballerina", 1]]
+ },
+ "traps": {
+  "13": {"name": "The Golden Present", "kind": "container", "object": "the big gold-wrapped present against the middle of the east wall", "save": "dex", "dc": 16, "dice": "10d10", "type": "fire", "effect": "blinded", "flavor": "The Golden Present: the bow pulls loose and the box bursts in a blast of burning confetti and glitter.", "spot": [1.5, 1, 1.5, 1]},
+  "9": {"name": "Cuckoo Darts", "kind": "wall", "save": "con", "dc": 15, "dice": "10d10", "type": "poison", "effect": "poisoned", "flavor": "Cuckoo Darts: every cuckoo along the east wall springs out at once and spits a needle.", "spot": [2.5, 0, 0.5, 2]},
+  "11": {"name": "The Runaway Train", "kind": "section", "save": "dex", "dc": 15, "dice": "10d10", "type": "bludgeoning", "effect": "prone", "flavor": "The Runaway Train: the clockwork engine whistles and comes around the loop far faster and heavier than any toy.", "spot": [1, 0.5, 3, 2]},
+  "15": {"name": "Sugar Glass Floor", "kind": "section", "save": "dex", "dc": 16, "dice": "10d10", "type": "fire", "effect": "restrained", "flavor": "Sugar Glass Floor: the thin sugar crust shatters and drops you into boiling syrup.", "spot": [0, 2.5, 5, 2.5]}
+ },
+ "lights": [[14, "#ffd27a", 15, 5], [4, "#ff9a4a", 30, 10], [8, "#ffcf8a", 15, 5], [12, "#9fd0ff", 35, 10]],
+ "entrance": [0.5, 0.5]
+}
