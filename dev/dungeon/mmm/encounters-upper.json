@@ -1,0 +1,86 @@
+{
+ "wall_offset": 35,
+ "sizes": {
+  "chained-debtor": 1,
+  "the-ghost-of-yule-present": 3,
+  "feast-glutton": 1,
+  "ledger-swarm": 1,
+  "the-ghost-of-yule-past": 1,
+  "phantom-dancer": 1,
+  "silas-grubb": 2,
+  "pallbearer-wight": 1,
+  "the-spirit-of-yule-yet-to-come": 3,
+  "shrouded-mourner": 1
+ },
+ "rooms": {
+  "1": [
+   [
+    "ledger-swarm",
+    6
+   ]
+  ],
+  "2": [
+   [
+    "the-ghost-of-yule-past",
+    1
+   ],
+   [
+    "phantom-dancer",
+    3
+   ]
+  ]
+ },
+ "trap_list": [
+  {
+   "room": 4,
+   "name": "The Miser's Needle",
+   "kind": "container",
+   "object": "the chest at the foot of the four-poster bed",
+   "save": "con",
+   "dc": 15,
+   "dice": "10d10",
+   "type": "poison",
+   "effect": "poisoned",
+   "flavor": "The Miser's Needle: a needle black with old poison jabs out of the chest's lock.",
+   "spot": [
+    1,
+    2.6,
+    2,
+    0.9
+   ],
+   "spotDC": 15
+  },
+  {
+   "room": 3,
+   "name": "The Watching Portraits",
+   "kind": "wall",
+   "save": "wis",
+   "dc": 15,
+   "dice": "10d10",
+   "type": "psychic",
+   "effect": "frightened",
+   "flavor": "The Watching Portraits: every painted face along the east wall turns to stare, and their eyes burn cold.",
+   "spot": [
+    1,
+    1,
+    1,
+    5
+   ],
+   "spotDC": 15
+  }
+ ],
+ "lights": [
+  [
+   2,
+   "#e8e0ff",
+   25,
+   5
+  ],
+  [
+   4,
+   "#ff9a4a",
+   10,
+   3
+  ]
+ ]
+}

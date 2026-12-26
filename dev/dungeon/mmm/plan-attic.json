@@ -1,0 +1,27 @@
+{
+ "code": "5LK5-1",
+ "name": "The Haunting of Marrowley Manor",
+ "slug": "the-haunting-of-marrowley-manor",
+ "floor": "attic",
+ "theme": "manor",
+ "override": "John, 2026-12-21: Watabou Dwellings house (seed 1226202601), concept The Haunting of Marrowley Manor (Christmas, after A Christmas Carol).",
+ "wall_text": "The frost-rimed grey brick bands around the floor are the tops of the manor's walls and the near-black is outside the building: keep them exactly as they are; do not move, redraw or extend any wall. ",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A dead miser's snowbound Victorian-era manor on a haunted Christmas Eve: dark wood furniture, cold candles and candelabra, faded holly and ivy garlands, cobwebs, a light rime of frost on everything, scattered ledger pages, iron cashboxes and coiled iron chains. Use many small objects (a dozen or more) rather than a few large ones; nothing larger than the sizes given. Furniture stands against the walls; the middle of the room stays mostly open.",
+ "rooms": {
+  "1": {
+   "code": "A1",
+   "name": "Servants' Garret",
+   "art": "a servants' garret under the roof: narrow cots with thin blankets against the walls, small trunks at their feet, a washbasin on a stand, candle stubs, roof beams, a staircase going down (already drawn)"
+  },
+  "2": {
+   "code": "A2",
+   "name": "Sickroom",
+   "art": "a sickroom where a man died in chains: a narrow sickbed with grey sheets, a bedside table crowded with medicine bottles, a hard chair, heavy iron chains heaped beside the bed with padlocked cashboxes, a writing desk with an unfinished ledger, a small iron chest"
+  },
+  "3": {
+   "code": "A3",
+   "name": "Long Attic",
+   "art": "a long dusty attic: old furniture under white dust sheets, steamer trunks and crates, a rocking horse, a cracked mirror, rolled carpets, a broken spinning wheel, two wooden chests, a stretch of rotten sagging floorboards in the middle"
+  }
+ }
+}

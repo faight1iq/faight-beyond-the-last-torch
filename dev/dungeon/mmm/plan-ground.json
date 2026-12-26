@@ -1,0 +1,32 @@
+{
+ "code": "5LK5-1",
+ "name": "The Haunting of Marrowley Manor",
+ "slug": "the-haunting-of-marrowley-manor",
+ "floor": "ground",
+ "theme": "manor",
+ "override": "John, 2026-12-21: Watabou Dwellings house (seed 1226202601), concept The Haunting of Marrowley Manor (Christmas, after A Christmas Carol).",
+ "wall_text": "The frost-rimed grey brick bands around the floor are the tops of the manor's walls and the near-black is outside the building: keep them exactly as they are; do not move, redraw or extend any wall. ",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A dead miser's snowbound Victorian-era manor on a haunted Christmas Eve: dark wood furniture, cold candles and candelabra, faded holly and ivy garlands, cobwebs, a light rime of frost on everything, scattered ledger pages, iron cashboxes and coiled iron chains. Use many small objects (a dozen or more) rather than a few large ones; nothing larger than the sizes given. Furniture stands against the walls; the middle of the room stays mostly open.",
+ "rooms": {
+  "1": {
+   "code": "G1",
+   "name": "Entrance Hall",
+   "art": "an L-shaped entrance hall of a cold manor: a coat stand with snow-dusted cloaks and an umbrella stand by the front door, a long side table with a cold candelabrum, a tall grandfather clock against a wall, two small portraits on easels, a frost-crusted doormat inside the door, heavy iron chains with padlocked cashboxes trailing across the floor, scattered ledger pages"
+  },
+  "2": {
+   "code": "G2",
+   "name": "Banquet Hall",
+   "art": "a manor banquet hall: a long banquet table made of three tables end to end along the long south arm, laden with a roast goose, plum puddings, a steaming wassail bowl, fruit and candles, dining chairs along both sides, two sideboards with silver platters against the walls, holly garlands, a staircase going up at the north end (already drawn)"
+  },
+  "3": {
+   "code": "G3",
+   "name": "Counting House",
+   "art": "a miser's counting house: two tall clerk's desks with high stools, shelves of ledgers against the walls, a heavy iron-bound strongbox against the north wall, a brass money scale, stacks of coins in neat towers on a small table, a coal scuttle beside a small cold fireplace, a staircase going down at the south end (already drawn)"
+  },
+  "4": {
+   "code": "G4",
+   "name": "Scullery",
+   "art": "a manor scullery: a stone sink and a pump against the wall, buckets, a rack of dirty plates and pans, a meat safe, a mop, sacks of potatoes, a small wooden chest in the east end"
+  }
+ }
+}

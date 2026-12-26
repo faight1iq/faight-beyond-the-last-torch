@@ -1,0 +1,51 @@
+{
+ "wall_offset": 35,
+ "sizes": {
+  "chained-debtor": 1,
+  "the-ghost-of-yule-present": 3,
+  "feast-glutton": 1,
+  "ledger-swarm": 1,
+  "the-ghost-of-yule-past": 1,
+  "phantom-dancer": 1,
+  "silas-grubb": 2,
+  "pallbearer-wight": 1,
+  "the-spirit-of-yule-yet-to-come": 3,
+  "shrouded-mourner": 1
+ },
+ "rooms": {
+  "2": [
+   [
+    "silas-grubb",
+    1
+   ]
+  ]
+ },
+ "trap_list": [
+  {
+   "room": 3,
+   "name": "Rotten Boards",
+   "kind": "hall",
+   "save": "dex",
+   "dc": 15,
+   "dice": "10d10",
+   "type": "bludgeoning",
+   "effect": "prone",
+   "flavor": "Rotten Boards: the sagging floor gives way and drops you hard onto the joists below.",
+   "spot": [
+    9,
+    0.5,
+    2,
+    1.5
+   ],
+   "spotDC": 15
+  }
+ ],
+ "lights": [
+  [
+   2,
+   "#9ec8ff",
+   15,
+   5
+  ]
+ ]
+}

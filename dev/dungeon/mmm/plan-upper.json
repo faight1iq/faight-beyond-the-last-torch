@@ -1,0 +1,32 @@
+{
+ "code": "5LK5-1",
+ "name": "The Haunting of Marrowley Manor",
+ "slug": "the-haunting-of-marrowley-manor",
+ "floor": "upper",
+ "theme": "manor",
+ "override": "John, 2026-12-21: Watabou Dwellings house (seed 1226202601), concept The Haunting of Marrowley Manor (Christmas, after A Christmas Carol).",
+ "wall_text": "The frost-rimed grey brick bands around the floor are the tops of the manor's walls and the near-black is outside the building: keep them exactly as they are; do not move, redraw or extend any wall. ",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A dead miser's snowbound Victorian-era manor on a haunted Christmas Eve: dark wood furniture, cold candles and candelabra, faded holly and ivy garlands, cobwebs, a light rime of frost on everything, scattered ledger pages, iron cashboxes and coiled iron chains. Use many small objects (a dozen or more) rather than a few large ones; nothing larger than the sizes given. Furniture stands against the walls; the middle of the room stays mostly open.",
+ "rooms": {
+  "1": {
+   "code": "U1",
+   "name": "Library",
+   "art": "a manor library: tall bookshelves of ledgers and account books along every wall, two leather reading chairs, a reading lectern, a writing desk with an inkwell, a fallen bookcase spilling books, loose pages drifting on the floor, a staircase going down (already drawn)"
+  },
+  "2": {
+   "code": "U2",
+   "name": "Parlor",
+   "art": "a Victorian parlor set for an old Christmas ball: a tall decorated Christmas tree with old ornaments and candles in one corner, a fiddler's chair and music stand, two settees and armchairs against the walls, a punch-bowl table, garlands, the middle of the room a clear dance floor, a staircase going up (already drawn)"
+  },
+  "3": {
+   "code": "U3",
+   "name": "Portrait Gallery",
+   "art": "a long narrow portrait gallery: framed family portraits hung flat against both long walls (drawn as thin dark frames against the walls), marble busts on small plinths, a velvet bench, a small iron-bound chest at the far end"
+  },
+  "4": {
+   "code": "U4",
+   "name": "Bedchamber",
+   "art": "a miser's cold bedchamber: a four-poster bed with tattered curtains against the north wall, a nightstand with a single candle stub and a bowl of gruel, a wardrobe, a washstand with a jug, a fireplace with a tiny fire, a dressing screen, a wooden chest at the foot of the bed"
+  }
+ }
+}

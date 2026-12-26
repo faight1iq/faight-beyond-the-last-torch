@@ -1,0 +1,46 @@
+{
+ "wall_offset": 35,
+ "sizes": {
+  "chained-debtor": 1,
+  "the-ghost-of-yule-present": 3,
+  "feast-glutton": 1,
+  "ledger-swarm": 1,
+  "the-ghost-of-yule-past": 1,
+  "phantom-dancer": 1,
+  "silas-grubb": 2,
+  "pallbearer-wight": 1,
+  "the-spirit-of-yule-yet-to-come": 3,
+  "shrouded-mourner": 1
+ },
+ "rooms": {
+  "1": [
+   [
+    "chained-debtor",
+    6
+   ]
+  ],
+  "2": [
+   [
+    "the-ghost-of-yule-present",
+    1
+   ],
+   [
+    "feast-glutton",
+    2
+   ]
+  ]
+ },
+ "trap_list": [],
+ "lights": [
+  [
+   2,
+   "#ffc070",
+   30,
+   10
+  ]
+ ],
+ "entrance": [
+  8.5,
+  3.2
+ ]
+}

@@ -46,7 +46,7 @@ for (const r of ROOMS) {
     flags: { [MOD]: { adventure: code, role: "room", room: r.n, ...(FL ? { floor: FL, code: r.code } : {}) } }, pages: [{ name: r.name, type: "text", text: { content: html } }] });
 }
 if (FL) {   // index of every floor built so far, in floor order, replacing any earlier index
-  const ORDER = ["ground", "basement", "upper"], NAMES = { ground: "Ground Floor", basement: "Basement", upper: "Upper Floor" };
+  const ORDER = cfg.floors || ["ground", "basement", "upper"], NAMES = cfg.floorNames || { ground: "Ground Floor", basement: "Basement", upper: "Upper Floor" };   // 5LK5-1: cfg.floors / cfg.floorNames for other floor sets
   const all = game.journal.filter(j => j.getFlag(MOD, "adventure") === code && j.getFlag(MOD, "role") === "room");
   const pg = overview.pages.contents[0];
   const base = pg.getFlag(MOD, "base") ?? pg.text.content;

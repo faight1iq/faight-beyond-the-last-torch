@@ -1,0 +1,105 @@
+{
+ "wall_offset": 35,
+ "sizes": {
+  "chained-debtor": 1,
+  "the-ghost-of-yule-present": 3,
+  "feast-glutton": 1,
+  "ledger-swarm": 1,
+  "the-ghost-of-yule-past": 1,
+  "phantom-dancer": 1,
+  "silas-grubb": 2,
+  "pallbearer-wight": 1,
+  "the-spirit-of-yule-yet-to-come": 3,
+  "shrouded-mourner": 1
+ },
+ "rooms": {
+  "1": [
+   [
+    "pallbearer-wight",
+    3
+   ]
+  ],
+  "2": [
+   [
+    "the-spirit-of-yule-yet-to-come",
+    1
+   ],
+   [
+    "shrouded-mourner",
+    2
+   ]
+  ]
+ },
+ "trap_list": [
+  {
+   "room": 2,
+   "name": "The Midnight Toll",
+   "kind": "door",
+   "save": "con",
+   "dc": 16,
+   "dice": "10d10",
+   "type": "thunder",
+   "effect": "deafened",
+   "flavor": "The Midnight Toll: the vault door booms like a great bell as it opens.",
+   "spot": [
+    0,
+    -1,
+    1,
+    2
+   ],
+   "spotDC": 16
+  },
+  {
+   "room": 1,
+   "name": "Chain Snap (c11)",
+   "kind": "container",
+   "object": "the iron-banded chest against the south wall",
+   "save": "str",
+   "dc": 15,
+   "dice": "5d10",
+   "type": "bludgeoning",
+   "effect": "restrained",
+   "flavor": "Chain Snap: a chain coils out of the chest and snaps tight.",
+   "spot": [
+    2,
+    6.3,
+    1,
+    0.7
+   ],
+   "spotDC": 15
+  },
+  {
+   "room": 2,
+   "name": "Grave-Cold Hasp (c13)",
+   "kind": "container",
+   "object": "the strongbox among the gold sacks, south wall",
+   "save": "con",
+   "dc": 15,
+   "dice": "5d10",
+   "type": "cold",
+   "effect": "prone",
+   "flavor": "Grave-Cold Hasp: a breath of grave-cold air bursts from under the lid.",
+   "spot": [
+    7,
+    3.3,
+    1,
+    0.7
+   ],
+   "spotDC": 15
+  }
+ ],
+ "lights": [
+  [
+   2,
+   "#ffd080",
+   20,
+   5
+  ],
+  [
+   1,
+   "#ffb060",
+   10,
+   3
+  ]
+ ]
+}

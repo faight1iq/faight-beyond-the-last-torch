@@ -1,0 +1,30 @@
+[
+ {
+  "n": 1,
+  "code": "G1",
+  "name": "Entrance Hall",
+  "read": "The front door swings open on a cold, dark hall that smells of candle smoke and old paper. Snow-dusted cloaks hang on a coat stand by the door, and a long side table under a dead candelabrum runs along the north wall of a narrow west wing. In the main hall, a tall grandfather clock stands against the east wall, its hands stopped at a quarter to midnight. Iron chains snake across the floorboards between padlocked cashboxes and drifts of ledger pages. Somewhere in the walls, chains drag and a voice counts slowly: one shilling, two shillings, three...",
+  "notes": "<p>Christmas Eve, a quarter to midnight, forever. The front door (north) opens from the snowy porch. The hall runs west (a narrow wing with the coat stand, side table and an easel portrait of a young Ambrose Marrowley) and south to a doorway into the passage to the Banquet Hall.</p><p>The cashboxes hold IOUs, not coin: hundreds of debts owed to Marrowley, each signed by a man now dead.</p><h3>Encounter</h3><p>6 <strong>Chained Debtor</strong>s drift out of the walls when the party is well inside. They want someone to carry their debt; a creature that takes one of the IOUs and promises aloud to pay it is ignored by that debtor (it moans and fades at the end of the fight).</p><h3>Chests</h3><ul><li><strong>The iron-bound chest at the west end of the south wall</strong>: 150 gp and a Bag of Holding. Not locked.</li><li><strong>The iron-bound chest beside it</strong>: 100 gp in a canvas bag. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li></ul>"
+ },
+ {
+  "n": 2,
+  "code": "G2",
+  "name": "Banquet Hall",
+  "read": "Warm gold light spills from this hall, and the smell hits you first: roast goose, plum pudding, hot spiced wine. A long banquet table runs down the middle of the room, laden with a goose, puddings, fruit and candles, with high-backed chairs along both sides. Sideboards of silver platters line the west wall. A staircase climbs from the narrow north end. Along the east arm of the room, a serving table holds a tureen and pies. Every dish steams. Every chair is pulled out, waiting.",
+  "notes": "<p>The feast of the Ghost of Yule Present: the food is real and delicious, and it never runs out. The stair at the north end goes up to the Library (U1).</p><h3>Encounter</h3><p><strong>The Ghost of Yule Present</strong> (Epic) sits at the head of the table with 2 <strong>Feast Glutton</strong>s eating beside him. He welcomes the party and insists they sit and eat. A party that eats a bite and raises a toast (DC 15 Charisma (Persuasion) by the speaker) may go upstairs in peace; he tells them that Marrowley's partner Silas, upstairs under the roof, holds the key to the vault and the clock. Refuse his food, or attack a guest, and he fights.</p><p><strong>Set piece:</strong> his Torch of Plenty: while it burns he has Epic Boss Resistance. Dousing it (an action with the wassail bowl, or 20 cold damage to it in one turn; it is held in his hand) removes it.</p><h3>Chests</h3><ul><li><strong>The small strongbox in the south-west corner</strong>: a Potion of Healing wrapped in a napkin. Not locked.</li></ul>"
+ },
+ {
+  "n": 3,
+  "code": "G3",
+  "name": "Counting House",
+  "read": "A cold office, lit by nothing. A small stone fireplace in the north-west corner holds one unlit lump of coal. A table by the north wall carries a brass money scale and neat towers of coins, and tall clerk's desks with high stools stand against the east and west walls. A long, narrow passage runs south between shelves of ledgers to a staircase going down into the dark.",
+  "notes": "<p>Marrowley's office. The coins on the table are counters, not money (brass tokens stamped with an M). The stair at the south end leads down to the Wine Cellar (B1).</p><p>No encounter.</p><h3>Chests</h3><ul><li><strong>The small chest at the foot of the ledger shelves, by the stair</strong>: 80 gp and a Candle of the Deep. Not locked.</li></ul>"
+ },
+ {
+  "n": 4,
+  "code": "G4",
+  "name": "Scullery",
+  "read": "A narrow scullery: a stone sink and a hand pump against the north wall, racks of dirty plates and hanging pans, buckets, a broom and a sack of potatoes. Everything is coated in a skin of frost.",
+  "notes": "<p>The servants' scullery. The plates are clean under the frost; nobody has eaten here in seven years.</p><p>No encounter.</p>"
+ }
+]

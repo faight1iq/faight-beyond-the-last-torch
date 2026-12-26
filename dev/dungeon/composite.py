@@ -51,6 +51,8 @@ def clear_lanes(L, meta, x0, y0, col, obj_a, sh_a, thr=0.15):
     rx, ry, rw, rh = meta["rect"]; cells = set(L.cells().keys()) if isinstance(L.cells(), dict) else set(L.cells())
     px = lambda cx, cy: (int((cx - L.X0) * S - x0), int((cy - L.Y0) * S - y0))
     lanes = []
+    cont = {tuple(c) for c in meta.get("cont", [])}     # 5LK5-1: the same room continues there (furnishing windows), not a doorway
+    cells = cells - cont
     for i in range(rw):
         if (rx + i, ry - 1) in cells: c, r = px(rx + i, ry); lanes.append((c, r, c + S, r + S // 2))
         if (rx + i, ry + rh) in cells: c, r = px(rx + i, ry + rh); lanes.append((c, r - S // 2, c + S, r))
@@ -104,7 +106,18 @@ def place(L, key, meta, crop, ret, base, fitmask=None, dbg=None):
             how = "magenta"
         except cv2.error:
             warp = np.eye(2, 3, dtype=np.float32); how = "identity"
-    if os.environ.get("FIT_PICK") and not fitmask:   # 5LH3-1: score every candidate fit on the wall band around the room, keep the best
+    if os.environ.get("FIT_BBOX") and not fitmask:   # 5LK5-1: map the return's magenta box onto the crop's (ChatGPT thickens walls a little)
+        def box(m):
+            cs = np.where(m.mean(0) > 0.05)[0]; rs = np.where(m.mean(1) > 0.05)[0]
+            return cs.min(), cs.max() + 1, rs.min(), rs.max() + 1
+        cx0, cx1, cy0, cy1 = box(magmask(crop)); qx0, qx1, qy0, qy1 = box(magmask(ret))
+        ax_ = (qx1 - qx0) / (cx1 - cx0); ay_ = (qy1 - qy0) / (cy1 - cy0)
+        bx_, by_ = qx0 - ax_ * cx0, qy0 - ay_ * cy0
+        lo = lambda n: 0.82 if n >= 3 else 0.92            # narrow strips: furniture along both walls hides the box; keep that axis
+        if not lo(meta["rect"][2]) <= ax_ <= 1.15: ax_, bx_ = 1.0, 0.0
+        if not lo(meta["rect"][3]) <= ay_ <= 1.15: ay_, by_ = 1.0, 0.0
+        warp = np.array([[ax_, 0, bx_], [0, ay_, by_]], np.float32); how = "bbox"; cc = None
+    elif os.environ.get("FIT_PICK") and not fitmask:   # 5LH3-1: score every candidate fit on the wall band around the room, keep the best
         rx_, ry_, rw_, rh_ = meta["rect"]; bx, by = L.px(rx_, ry_); bx -= x0; by -= y0
         band = np.zeros((N, N), bool); m_ = S // 2
         band[max(0, by - m_):by + rh_ * S + m_, max(0, bx - m_):bx + rw_ * S + m_] = True

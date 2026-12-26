@@ -1,0 +1,268 @@
+[
+ {
+  "id": "c1",
+  "floor": "ground",
+  "room": 1,
+  "where": "the iron-bound chest at the west end of the south wall",
+  "square": [
+   9,
+   12
+  ],
+  "stand": [
+   9,
+   11.3,
+   1,
+   0.7
+  ],
+  "contents": "150 gp and a Bag of Holding",
+  "locked": false,
+  "trapped": false
+ },
+ {
+  "id": "c2",
+  "floor": "ground",
+  "room": 1,
+  "where": "the iron-bound chest beside it",
+  "square": [
+   10,
+   12
+  ],
+  "stand": [
+   10,
+   11.3,
+   1,
+   0.7
+  ],
+  "contents": "100 gp in a canvas bag",
+  "locked": true,
+  "trapped": false
+ },
+ {
+  "id": "c3",
+  "floor": "ground",
+  "room": 2,
+  "where": "the small strongbox in the south-west corner",
+  "square": [
+   8,
+   24
+  ],
+  "stand": [
+   9,
+   24,
+   0.8,
+   1
+  ],
+  "contents": "a Potion of Healing wrapped in a napkin",
+  "locked": false,
+  "trapped": false
+ },
+ {
+  "id": "c4",
+  "floor": "ground",
+  "room": 3,
+  "where": "the small chest at the foot of the ledger shelves, by the stair",
+  "square": [
+   3,
+   22
+  ],
+  "stand": [
+   2,
+   22,
+   0.8,
+   1
+  ],
+  "contents": "80 gp and a Candle of the Deep",
+  "locked": false,
+  "trapped": false
+ },
+ {
+  "id": "c5",
+  "floor": "upper",
+  "room": 4,
+  "where": "the chest at the foot of the four-poster bed",
+  "square": [
+   3,
+   7
+  ],
+  "stand": [
+   3,
+   7.6,
+   2,
+   0.9
+  ],
+  "contents": "a Cloak of Protection folded around Marrowley's will",
+  "locked": false,
+  "trapped": true
+ },
+ {
+  "id": "c6",
+  "floor": "upper",
+  "room": 4,
+  "where": "the trunk against the south wall, east of the bust",
+  "square": [
+   10,
+   9
+  ],
+  "stand": [
+   10,
+   8.3,
+   1,
+   0.7
+  ],
+  "contents": "120 gp and Marrowley's Pocket Watch",
+  "locked": true,
+  "trapped": false
+ },
+ {
+  "id": "c7",
+  "floor": "attic",
+  "room": 1,
+  "where": "the trunk against the south wall, west of the writing table",
+  "square": [
+   7,
+   15
+  ],
+  "stand": [
+   7,
+   14.3,
+   1,
+   0.7
+  ],
+  "contents": "a Potion of Healing under a maid's spare apron",
+  "locked": false,
+  "trapped": false
+ },
+ {
+  "id": "c8",
+  "floor": "attic",
+  "room": 2,
+  "where": "the small iron chest in the south-west corner",
+  "square": [
+   2,
+   21
+  ],
+  "stand": [
+   2,
+   20.3,
+   1,
+   0.7
+  ],
+  "contents": "100 gp and a Wand of Web",
+  "locked": true,
+  "trapped": false
+ },
+ {
+  "id": "c9",
+  "floor": "attic",
+  "room": 3,
+  "where": "the big steamer trunk against the north wall",
+  "square": [
+   8,
+   23
+  ],
+  "stand": [
+   8,
+   23.6,
+   1,
+   0.9
+  ],
+  "contents": "60 gp and a Potion of Climbing",
+  "locked": true,
+  "trapped": false
+ },
+ {
+  "id": "c10",
+  "floor": "attic",
+  "room": 3,
+  "where": "the trunk against the north wall, above the rotten boards",
+  "square": [
+   12,
+   23
+  ],
+  "stand": [
+   12,
+   23.6,
+   1,
+   0.9
+  ],
+  "contents": "40 gp and a bundle of love letters never sent",
+  "locked": false,
+  "trapped": false
+ },
+ {
+  "id": "c11",
+  "floor": "basement",
+  "room": 1,
+  "where": "the iron-banded chest against the south wall",
+  "square": [
+   4,
+   24
+  ],
+  "stand": [
+   4,
+   23.3,
+   1,
+   0.7
+  ],
+  "contents": "100 gp and a Potion of Healing",
+  "locked": false,
+  "trapped": true
+ },
+ {
+  "id": "c12",
+  "floor": "basement",
+  "room": 2,
+  "where": "the open treasure chest heaped with gold, south wall",
+  "square": [
+   9,
+   24
+  ],
+  "stand": [
+   9,
+   23.3,
+   1,
+   0.7
+  ],
+  "contents": "400 gp",
+  "locked": true,
+  "trapped": false
+ },
+ {
+  "id": "c13",
+  "floor": "basement",
+  "room": 2,
+  "where": "the strongbox among the gold sacks, south wall",
+  "square": [
+   15,
+   24
+  ],
+  "stand": [
+   15,
+   23.3,
+   1,
+   0.7
+  ],
+  "contents": "250 gp",
+  "locked": false,
+  "trapped": true
+ },
+ {
+  "id": "c14",
+  "floor": "basement",
+  "room": 2,
+  "where": "the iron chest in the alcove off the vault",
+  "square": [
+   17,
+   20
+  ],
+  "stand": [
+   17,
+   20.4,
+   1,
+   0.8
+  ],
+  "contents": "a Ring of Spell Storing in a velvet box",
+  "locked": true,
+  "trapped": false
+ }
+]

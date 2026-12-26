@@ -8,7 +8,7 @@ const MOD = cfg.mod || "faight-beyond-the-last-torch", code = cfg.code;
 const LINKS = await (await fetch(`/modules/${MOD}/dev/dungeon/${cfg.key}/links.json?${Date.now()}`)).json();
 const scene = f => game.scenes.find(s => s.getFlag(MOD, "adventure") === code && s.getFlag(MOD, "floor") === f);
 const report = {};
-for (const f of ["ground", "basement", "upper"]) {
+for (const f of cfg.floors || ["ground", "basement", "upper"]) {   // 5LK5-1: cfg.floors
   const s = scene(f); if (!s) continue;
   const old = s.tiles.filter(t => t.getFlag(MOD, "role") === "stair-link").map(t => t.id);
   if (old.length) await s.deleteEmbeddedDocuments("Tile", old);

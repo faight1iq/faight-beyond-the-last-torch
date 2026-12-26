@@ -1,0 +1,22 @@
+{
+ "code": "5LK5-1",
+ "name": "The Haunting of Marrowley Manor",
+ "slug": "the-haunting-of-marrowley-manor",
+ "floor": "basement",
+ "theme": "manor",
+ "override": "John, 2026-12-21: Watabou Dwellings house (seed 1226202601), concept The Haunting of Marrowley Manor (Christmas, after A Christmas Carol).",
+ "wall_text": "The frost-rimed grey brick bands around the floor are the tops of the manor's walls and the near-black is outside the building: keep them exactly as they are; do not move, redraw or extend any wall. ",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. A dead miser's snowbound Victorian-era manor on a haunted Christmas Eve: dark wood furniture, cold candles and candelabra, faded holly and ivy garlands, cobwebs, a light rime of frost on everything, scattered ledger pages, iron cashboxes and coiled iron chains. Use many small objects (a dozen or more) rather than a few large ones; nothing larger than the sizes given. Furniture stands against the walls; the middle of the room stays mostly open.",
+ "rooms": {
+  "1": {
+   "code": "B1",
+   "name": "Wine Cellar",
+   "art": "a manor wine cellar: wine racks along the walls, stacked barrels and casks, crates, cobwebs, a plain coffin on two trestles, a staircase going up in the south-west corner (already drawn)"
+  },
+  "2": {
+   "code": "B2",
+   "name": "Vault of the Great Clock",
+   "art": "a miser's vault: sacks and heaps of gold coins, iron strongboxes and chests stacked along the walls, ledgers, brass gears and clockwork machinery mounted along the north wall, three heavy iron clock weights hanging on chains near the north wall"
+  }
+ }
+}

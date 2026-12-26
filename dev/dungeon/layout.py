@@ -107,7 +107,7 @@ class Layout:
         for n, i in enumerate(order, 1):
             r = self.rects[i]
             notes = [nt for nt in self.notes if cell.get((math.floor(nt["pos"]["x"]), math.floor(nt["pos"]["y"]))) == i]
-            rooms.append(dict(n=n, idx=i, code=r.get("code", str(n)), rect=(r["x"], r["y"], r["w"], r["h"]), rotunda=bool(r.get("rotunda")),
+            rooms.append(dict(n=n, idx=i, code=r.get("code", str(n)), rect=tuple(r["bbox"]) if r.get("bbox") else (r["x"], r["y"], r["w"], r["h"]), rotunda=bool(r.get("rotunda")),
                               ending=bool(r.get("ending")), notes=notes,
                               columns=sorted(c for c in self.columns if r["x"] <= c[0] < r["x"] + r["w"] and r["y"] <= c[1] < r["y"] + r["h"]),
                               water=sorted(c for c in self.water if r["x"] <= c[0] < r["x"] + r["w"] and r["y"] <= c[1] < r["y"] + r["h"])))
