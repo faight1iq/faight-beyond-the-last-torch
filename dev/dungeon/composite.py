@@ -45,6 +45,48 @@ def shrink_objects(col, obj_a, sh_a, rect, f, min_area=150, tol=70):
     return col2, o2, s2
 
 
+def clean_seams(meta, x0, y0, obj_a, sh_a, rm):
+    """5LK5-1 after-action: ChatGPT draws a wall along the edge of a furnishing window where the room continues
+    (meta["cont"]) and sometimes thin partition lines across the floor. Code draws every real wall, so remove
+    (a) thin straight pieces touching a continuation seam and (b) long thin straight lines anywhere in the room.
+    Returns obj_a, sh_a and the list of removed boxes (crop px)."""
+    rx, ry, rw, rh = meta["rect"]
+    ax, ay = (rx + 1) * S - x0, (ry + 1) * S - y0          # room rect in crop px (map px = (cell + 1) * S)
+    seams = np.zeros(obj_a.shape, np.uint8)
+    band = int(S * 0.45)
+    for cx, cy in meta.get("cont", []):
+        if cx < rx:  c = ax;            seams[max(0, ay + (cy - ry) * S):ay + (cy - ry + 1) * S, max(0, c - 8):c + band] = 1
+        elif cx >= rx + rw: c = ax + rw * S; seams[max(0, ay + (cy - ry) * S):ay + (cy - ry + 1) * S, max(0, c - band):c + 8] = 1
+        elif cy < ry: r = ay;           seams[max(0, r - 8):r + band, max(0, ax + (cx - rx) * S):ax + (cx - rx + 1) * S] = 1
+        else:        r = ay + rh * S;   seams[max(0, r - band):r + 8, max(0, ax + (cx - rx) * S):ax + (cx - rx + 1) * S] = 1
+    m = ((np.maximum(obj_a, sh_a) > 0.3) & rm).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)
+    kill = np.zeros(n, bool); boxes = []
+    for i in range(1, n):
+        x, y, w, h, a = st[i]
+        L_, T_ = max(w, h), min(w, h)
+        fill = a / max(1, w * h)
+        near_wall = (min(x - ax, ax + rw * S - (x + w)) if h >= w else min(y - ay, ay + rh * S - (y + h))) < 0.35 * S   # shelves and racks stand along real walls
+        thin_line = L_ >= 1.5 * S and T_ <= 0.3 * S and fill > 0.45 and not near_wall
+        on_seam = seams[y:y + h, x:x + w][lab[y:y + h, x:x + w] == i].any()
+        if (on_seam and L_ >= 0.9 * S and T_ <= 0.4 * S) or thin_line:
+            kill[i] = True; boxes.append([int(x + x0), int(y + y0), int(w), int(h)])
+    km = kill[lab].astype(np.uint8)
+    # (c) a thin straight line running along a seam, even where it touches furniture (pixels, not whole pieces)
+    om = ((obj_a > 0.3) & rm).astype(np.uint8)
+    for vert in (True, False):
+        Lk = np.ones((int(0.9 * S), 1) if vert else (1, int(0.9 * S)), np.uint8)
+        Wk = np.ones((1, int(0.22 * S)) if vert else (int(0.22 * S), 1), np.uint8)
+        line = cv2.morphologyEx(om, cv2.MORPH_OPEN, Lk) & (1 - cv2.morphologyEx(om, cv2.MORPH_OPEN, Wk)) & seams
+        if line.sum() > 0.5 * S:
+            ys, xs = np.nonzero(line); boxes.append([int(xs.min() + x0), int(ys.min() + y0), int(xs.max() - xs.min() + 1), int(ys.max() - ys.min() + 1)])
+            km |= line
+    if km.any():
+        km = cv2.dilate(km, np.ones((9, 9), np.uint8)).astype(bool)
+        obj_a = np.where(km, 0, obj_a); sh_a = np.where(km, 0, sh_a)
+    return obj_a, sh_a, boxes
+
+
 def clear_lanes(L, meta, x0, y0, col, obj_a, sh_a, thr=0.15):
     """Remove whole objects (with shadows) that stand in a doorway lane: the 5-ft band just inside each doorway, the doorway's width.
     After-action 5LEV-1: no object may sit in a door lane. Returns the arrays and the number of objects removed."""
@@ -187,6 +229,9 @@ def place(L, key, meta, crop, ret, base, fitmask=None, dbg=None):
         if len(hit):
             km = cv2.dilate(np.isin(lab_, hit).astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool)
             obj_a = np.where(km, 0, obj_a); shadow_a = np.where(km, 0, shadow_a)
+    seam_boxes = []
+    if not os.environ.get("KEEP_SEAMS"):
+        obj_a, shadow_a, seam_boxes = clean_seams(meta, x0, y0, obj_a, shadow_a, rm)
     shrink = os.environ.get("SHRINK", "")          # "auto": f = 3 / crop size in squares, 0.45-0.9; or a number
     if key in os.environ.get("SHRINK_SKIP", "").split(","): shrink = ""   # rooms already at true scale (supplement returns)
     if shrink:
@@ -211,7 +256,7 @@ def place(L, key, meta, crop, ret, base, fitmask=None, dbg=None):
     objfrac = float((obj_a * rm).sum() / max(1, rm.sum()))
     if dbg:
         Image.fromarray(base[by0:by1, bx0:bx1]).resize(((bx1 - bx0) // 3, (by1 - by0) // 3), Image.LANCZOS).save(dbg)
-    return dict(key=key, fit=how, ecc=None if cc is None else round(float(cc), 3), objfrac=round(objfrac, 3), cleared=cleared,
+    return dict(key=key, fit=how, ecc=None if cc is None else round(float(cc), 3), objfrac=round(objfrac, 3), cleared=cleared, seams=seam_boxes,
                 scale=[round(float(warp[0, 0]), 3), round(float(warp[1, 1]), 3)], shift=[round(float(warp[0, 2])), round(float(warp[1, 2]))])
 
 

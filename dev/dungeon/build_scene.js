@@ -41,7 +41,7 @@ const link = (html, room) => {
 };
 const journals = {};
 for (const r of ROOMS) {
-  const html = `<blockquote class="read-aloud"><p><em>${r.read}</em></p></blockquote><h2>DM Notes</h2>${link(r.notes, r.n)}<hr><p>Back to @UUID[JournalEntry.${overview.id}]{${name} — Overview}.</p>`;
+  const html = `<blockquote class="read-aloud"><p><em>${r.read}</em></p></blockquote><h2>DM Notes</h2>${link(r.notes, r.n)}${r.containers?.length ? "<h3>Other containers</h3><ul>" + r.containers.map(([a, b]) => `<li><strong>${a}:</strong> ${b}</li>`).join("") + "</ul>" : ""}<hr><p>Back to @UUID[JournalEntry.${overview.id}]{${name} — Overview}.</p>`;
   journals[r.n] = await JournalEntry.create({ name: r.code ? `${r.code} ${r.name}` : `${String(r.n).padStart(2, "0")}. ${r.name}`, folder: folder("JournalEntry").id,
     flags: { [MOD]: { adventure: code, role: "room", room: r.n, ...(FL ? { floor: FL, code: r.code } : {}) } }, pages: [{ name: r.name, type: "text", text: { content: html } }] });
 }
@@ -81,7 +81,7 @@ await scene.createEmbeddedDocuments("Wall", S.walls.map(w => ({ c: w.c, door: w.
 await scene.createEmbeddedDocuments("Note", S.notes.map(n => ({ x: n.x, y: n.y, entryId: journals[n.n].id, pageId: journals[n.n].pages.contents[0].id,
   text: n.code ?? String(n.n), iconSize: 40, fontSize: 32, texture: { src: "icons/svg/book.svg" }, global: false })));
 await scene.createEmbeddedDocuments("AmbientLight", S.lights.map(l => ({ x: l.x, y: l.y, config: { dim: l.dim, bright: l.bright, color: l.color, alpha: 0.35, animation: { type: "torch", speed: 2, intensity: 2 } },
-  flags: { [MOD]: { role: "glow", room: l.room } } })));
+  flags: { [MOD]: { role: l.role || "glow", room: l.room } } })));   // candles.py adds role "candle" (one light per drawn candle group)
 const bySlug = Object.fromEntries(Object.values(actors).map(a => [a.getFlag(MOD, "slug"), a]));
 const toks = [];
 for (const t of S.tokens) {

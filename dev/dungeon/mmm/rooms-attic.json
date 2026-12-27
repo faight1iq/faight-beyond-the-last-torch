@@ -4,20 +4,46 @@
   "code": "A1",
   "name": "Servants' Garret",
   "read": "Under the roof beams, narrow cots with thin grey blankets stand in rows against the walls, each with a small trunk at its foot. A clothesline of grey laundry hangs across the east end. Candle stubs, basins and a long writing table cluttered with papers and chains line the south wall. It is bitterly cold. Every blanket is folded, every cot empty.",
-  "notes": "<p>The stair down goes to the Parlor (U2). A doorway in the south-east corner leads to a short passage and the Sickroom (A2).</p><p>No encounter.</p><h3>Chests</h3><ul><li><strong>The trunk against the south wall, west of the writing table</strong>: a Potion of Healing under a maid's spare apron. Not locked.</li></ul>"
+  "notes": "<p>The stair down goes to the Parlor (U2). A doorway in the south-east corner leads to a short passage and the Sickroom (A2).</p><p>No encounter.</p><h3>Chests</h3><ul><li><strong>The trunk against the south wall, west of the writing table</strong>: a Potion of Healing under a maid's spare apron. Not locked.</li></ul>",
+  "containers": [
+   [
+    "Trunks at the foot of each cot",
+    "Spare uniforms and a few cp each. One holds a wrapped present addressed \"To Mr. Marrowley, from Martha\": a knitted scarf."
+   ]
+  ]
  },
  {
   "n": 2,
   "code": "A2",
   "name": "Sickroom",
   "read": "A narrow sickbed with grey sheets stands against the north wall, and heavy iron chains lie heaped across it and over the floor beside it, piled with padlocked cashboxes. A bedside table is crowded with medicine bottles. A writing desk with an unfinished ledger stands against the west wall; a second cot, a bookcase and a cupboard stand in the middle of the room. The chains move. Something rises out of them.",
-  "notes": "<p>Silas Grubb died here seven years ago tonight.</p><h3>Encounter</h3><p><strong>Silas Grubb, the Chained Partner</strong> (Epic). He rises from the heaped chains. He wants Marrowley to suffer as he does. Reading his name aloud from the unfinished ledger on the writing desk (an action) makes him lose his next Response. He carries <strong>Silas Grubb's Vault Key</strong> on his chain.</p><h3>Chests</h3><ul><li><strong>The small iron chest in the south-west corner</strong>: 100 gp and a Wand of Web. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li></ul>"
+  "notes": "<p>Silas Grubb died here seven years ago tonight.</p><h3>Encounter</h3><p><strong>Silas Grubb, the Chained Partner</strong> (Epic). He rises from the heaped chains. He wants Marrowley to suffer as he does. Reading his name aloud from the unfinished ledger on the writing desk (an action) makes him lose his next Response. He carries <strong>Silas Grubb's Vault Key</strong> on his chain.</p><h3>Chests</h3><ul><li><strong>The small iron chest in the south-west corner</strong>: 100 gp and a Wand of Web. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li></ul>",
+  "containers": [
+   [
+    "Cupboard",
+    "Bandages, two empty healing-potion bottles, a bedpan."
+   ],
+   [
+    "Bookcase",
+    "Sermons on charity, never read."
+   ]
+  ]
  },
  {
   "n": 3,
   "code": "A3",
   "name": "Long Attic",
   "read": "A long, low attic packed with the junk of a hundred years: furniture under white dust sheets, steamer trunks, crates, rolled carpets, a cracked mirror. A broken spinning wheel and a rocking horse stand at the east end. Halfway along, the floorboards sag and split, black with rot.",
-  "notes": "<p>Reached by a short passage from the Sickroom (A2).</p><h3>Trap: Rotten Boards</h3><ul><li><strong>Trigger:</strong> stepping onto the rotten boards in the middle of the long attic.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) notices the sagging, blackened boards.</li><li><strong>Effect:</strong> DC 15 Dexterity saving throw [[/save dex 15]]; [[/damage 10d10 bludgeoning]] and the Prone condition on a failure, half damage only on a success.</li><li><strong>Disarm or avoid:</strong> Step around them along the walls, or lay a plank across.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success).</li></ul><h3>Chests</h3><ul><li><strong>The big steamer trunk against the north wall</strong>: 60 gp and a Potion of Climbing. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li><li><strong>The trunk against the north wall, above the rotten boards</strong>: 40 gp and a bundle of love letters never sent. Not locked.</li></ul>"
+  "notes": "<p>Reached by a short passage from the Sickroom (A2).</p><h3>Trap: Rotten Boards</h3><ul><li><strong>Trigger:</strong> stepping onto the rotten boards in the middle of the long attic.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) notices the sagging, blackened boards.</li><li><strong>Effect:</strong> DC 15 Dexterity saving throw [[/save dex 15]]; [[/damage 10d10 bludgeoning]] and the Prone condition on a failure, half damage only on a success.</li><li><strong>Disarm or avoid:</strong> Step around them along the walls, or lay a plank across.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success).</li></ul><h3>Chests</h3><ul><li><strong>The big steamer trunk against the north wall</strong>: 60 gp and a Potion of Climbing. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li><li><strong>The trunk against the north wall, above the rotten boards</strong>: 40 gp and a bundle of love letters never sent. Not locked.</li></ul>",
+  "containers": [
+   [
+    "Steamer trunks and crates",
+    "Old clothes, a child's tin soldiers, and a music box that plays the parlor's reel."
+   ],
+   [
+    "Furniture under the dust sheets",
+    "Dresser drawers with lace, ribbons and 7 sp."
+   ]
+  ]
  }
 ]

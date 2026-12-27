@@ -4,7 +4,13 @@
   "code": "U1",
   "name": "Library",
   "read": "The stair opens into a library of account books. Shelves of ledgers line the walls, and one tall bookcase has fallen against the east wall, spilling books and pages across the floor. Two leather armchairs and a reading lectern stand in the north-east corner; a writing desk with an inkwell stands in the middle of the room. As you step off the stair, the loose pages on the floor lift and begin to turn, slowly, as if in a wind.",
-  "notes": "<p>The stair down goes to the Banquet Hall (G2). A narrow south wing of shelves holds a rolling ladder and a reading table.</p><h3>Encounter</h3><p>6 <strong>Ledger Swarm</strong>s rise from the pages. They are mindless and fight until destroyed; fire scatters them (vulnerability).</p>"
+  "notes": "<p>The stair down goes to the Banquet Hall (G2). A narrow south wing of shelves holds a rolling ladder and a reading table.</p><h3>Encounter</h3><p>6 <strong>Ledger Swarm</strong>s rise from the pages. They are mindless and fight until destroyed; fire scatters them (vulnerability).</p>",
+  "containers": [
+   [
+    "Writing desk",
+    "Sealing wax and the signet ring of the Marrowley house (25 gp)."
+   ]
+  ]
  },
  {
   "n": 2,
@@ -25,6 +31,20 @@
   "code": "U4",
   "name": "Bedchamber",
   "read": "A cold, grand bedchamber. A four-poster bed with tattered grey curtains stands against the north wall with a chest at its foot, and a second, plainer bed stands further east. A tiny fire gutters in the fireplace in the east wall beside a dressing screen and a hard chair, and a worn rug lies before it. A wardrobe stands in the north-east corner. On the nightstand by the great bed: one candle stub and a bowl of cold gruel.",
-  "notes": "<p>Ambrose Marrowley's room. He is not here: his body lies in the coffin in the Wine Cellar (B1), and his ghost is bound inside the Great Clock. The second bed was his wife's; she left him forty years ago, the Christmas of the ball in the parlor.</p><p>No encounter.</p><h3>Trap: The Miser's Needle</h3><ul><li><strong>Trigger:</strong> reaching into or opening the chest at the foot of the four-poster bed (the squares in front of it); the GM can also fire it by clicking when someone opens it from range.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) spots a black needle tip in the lock.</li><li><strong>Effect:</strong> DC 15 Constitution saving throw [[/save con 15]]; [[/damage 10d10 poison]] and the Poisoned condition on a failure, half damage only on a success.</li><li><strong>Disarm or avoid:</strong> DC 15 Thieves' Tools, or open it with a pole or a spell.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success).</li></ul><h3>Chests</h3><ul><li><strong>The chest at the foot of the four-poster bed</strong>: a Cloak of Protection folded around Marrowley's will. Not locked.</li><li><strong>The trunk against the south wall, east of the bust</strong>: 120 gp and Marrowley's Pocket Watch. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li></ul>"
+  "notes": "<p>Ambrose Marrowley's room. He is not here: his body lies in the coffin in the Wine Cellar (B1), and his ghost is bound inside the Great Clock. The second bed was his wife's; she left him forty years ago, the Christmas of the ball in the parlor.</p><p>No encounter.</p><h3>Trap: The Miser's Needle</h3><ul><li><strong>Trigger:</strong> reaching into or opening the chest at the foot of the four-poster bed (the squares in front of it); the GM can also fire it by clicking when someone opens it from range.</li><li><strong>Find:</strong> DC 15 Wisdom (Perception) spots a black needle tip in the lock.</li><li><strong>Effect:</strong> DC 15 Constitution saving throw [[/save con 15]]; [[/damage 10d10 poison]] and the Poisoned condition on a failure, half damage only on a success.</li><li><strong>Disarm or avoid:</strong> DC 15 Thieves' Tools, or open it with a pole or a spell.</li><li><strong>Automation:</strong> a hidden Monk's Active Tiles tile asks the entering character for the save through Monk's TokenBar and applies the damage (half on a success).</li></ul><h3>Chests</h3><ul><li><strong>The chest at the foot of the four-poster bed</strong>: a Cloak of Protection folded around Marrowley's will. Not locked.</li><li><strong>The trunk against the south wall, east of the bust</strong>: 120 gp and Marrowley's Pocket Watch. Locked: DC 15 Dexterity check with Thieves' Tools to pick, or DC 18 Strength (Athletics) to force.</li></ul>",
+  "containers": [
+   [
+    "Wardrobe",
+    "Moth-eaten suits; at the back, a lady's ball gown forty years out of date."
+   ],
+   [
+    "Nightstand",
+    "Spectacles, a bottle of laudanum, and a locket with a woman's portrait."
+   ],
+   [
+    "Washstand",
+    "A shaving kit and a cake of soap."
+   ]
+  ]
  }
 ]
