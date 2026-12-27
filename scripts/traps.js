@@ -225,6 +225,24 @@ Hooks.on("updateTile", (tile, changes) => {
   if (foundry.utils.hasProperty(changes, "flags.monks-active-tiles.active")) showState(tile);
 });
 
+// Door traps (John, 2026-12-26): a trapped door fires when it is opened, not when someone walks near it.
+// The door wall carries flags.<module>.trap = <trap name>; its trap tile is the small tile on the door.
+// Target: the nearest player-owned token within 10 ft of the door (the one who opened it).
+Hooks.on("updateWall", async (wall, changes) => {
+  if (!isActiveGM() || changes.ds !== CONST.WALL_DOOR_STATES.OPEN) return;
+  const name = wall.getFlag(MODULE_ID, "trap"); if (!name) return;
+  const scene = wall.parent;
+  const tile = scene.tiles.find(t => t.getFlag(MODULE_ID, "role") === "trap" && t.getFlag(MODULE_ID, "trap") === name && t.getFlag("monks-active-tiles", "active"));
+  if (!tile) return;
+  const mx = (wall.c[0] + wall.c[2]) / 2, my = (wall.c[1] + wall.c[3]) / 2;
+  const reach = scene.grid.size * (10 / scene.grid.distance);
+  const near = scene.tokens.filter(t => t.hasPlayerOwner)
+    .map(t => [t, Math.hypot(t.x + t.width * scene.grid.size / 2 - mx, t.y + t.height * scene.grid.size / 2 - my)])
+    .filter(([, d]) => d <= reach + scene.grid.size).sort((a, b) => a[1] - b[1]);
+  if (!near.length) return ui.notifications.info(`${name}: the door opened with no hero beside it; trap not fired.`);
+  await tile.trigger({ tokens: [near[0][0]], method: "trigger" });
+});
+
 Hooks.once("init", () => {
   const mod = game.modules.get(MODULE_ID);
   mod.api = Object.assign(mod.api ?? {}, { trapControl, armTrap, disarmTrap });

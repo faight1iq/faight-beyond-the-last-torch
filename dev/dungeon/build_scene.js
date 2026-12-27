@@ -105,9 +105,24 @@ const trapTiles = S.traps.map(t => {
     { id: foundry.utils.randomID(), action: "anchor", data: { tag: "pass", stop: true } },
     { id: foundry.utils.randomID(), action: "hurtheal", data: { entity: cur, value: `-[[floor((${t.dice})/2)]]`, chatMessage: true, rollmode: "roll", showdice: true } }, deact()
   ];
-  return { texture: { src: `modules/${MOD}/assets/tiles/trap-red.webp`, tint: "#ff0000" }, alpha: 0.7, hidden: true, x: t.px[0], y: t.px[1], width: t.px[2], height: t.px[3],
-    flags: { [MOD]: { role: "trap", room: t.room, trap: t.name, kind: t.kind ?? "floor", spotDC: t.spotDC ?? t.dc },
-      "monks-active-tiles": { active: true, trigger: ["enter"], restriction: "player", controlled: "all", pertoken: false, minrequired: 0, chance: 100, actions, name: t.name } } };
+  // Door and container traps fire when someone opens or investigates the thing, never from walking over floor
+  // (John, 2026-12-26): a small tile on the door or the chest, Click trigger for the GM (select the hero's token,
+  // click the tile); a door trap also fires from traps.js when its flagged door is opened.
+  const onObject = t.kind === "door" || t.kind === "container";
+  let [x, y, w, h] = t.px;
+  if (onObject) {
+    const cx = x + w / 2, cy = y + h / 2;
+    let tx = cx, ty = cy;
+    if (t.kind === "container" && t.chest) { tx = t.chest[0]; ty = t.chest[1]; }        // chest centre in scene px, when known
+    else if (t.kind === "container") {                                                   // stand area in front of the chest: the chest is on its far side from the room centre
+      const r = S.rooms?.[t.room]?.rect; if (r) { const rcx = (r[0] + 1 + r[2] / 2) * 280, rcy = (r[1] + 1 + r[3] / 2) * 280;
+        if (w >= h) ty = cy + Math.sign(cy - rcy) * (h / 2 + 35); else tx = cx + Math.sign(cx - rcx) * (w / 2 + 35); }
+    }
+    x = Math.round(tx - 70); y = Math.round(ty - 70); w = 140; h = 140;
+  }
+  return { texture: { src: `modules/${MOD}/assets/tiles/trap-red.webp`, tint: "#ff0000" }, alpha: 0.7, hidden: true, x, y, width: w, height: h,
+    flags: { [MOD]: { role: "trap", room: t.room, trap: t.name, kind: t.kind ?? "floor", spotDC: t.spotDC ?? t.dc, ...(t.object ? { object: t.object } : {}) },
+      "monks-active-tiles": { active: true, trigger: onObject ? ["click"] : ["enter"], restriction: onObject ? "gm" : "player", controlled: "all", pertoken: false, minrequired: 0, chance: 100, actions, name: t.name } } };
 });
 if (S.teleport) {
   const t = S.teleport;
@@ -117,6 +132,14 @@ if (S.teleport) {
         actions: [{ id: foundry.utils.randomID(), action: "teleport", data: { entity: { id: "token", name: "Triggering Token" }, location: { x: t.dest[0] + 70, y: t.dest[1] + 70, sceneId: scene.id }, position: "center", remotesnap: true, animatepan: false, triggerremote: false, deletesource: false, preservesettings: false, avoidtokens: true, colour: "#8a5cff" } }] } } });
 }
 await scene.createEmbeddedDocuments("Tile", trapTiles);
+// door traps: flag the door wall nearest the trap tile so traps.js fires the trap when that door is opened
+for (const t of scene.tiles.filter(t => t.getFlag(MOD, "kind") === "door")) {
+  const cx = t.x + t.width / 2, cy = t.y + t.height / 2;
+  const d = scene.walls.filter(w => w.door > 0).map(w => [w, Math.hypot((w.c[0] + w.c[2]) / 2 - cx, (w.c[1] + w.c[3]) / 2 - cy)]).sort((a, b) => a[1] - b[1])[0];
+  if (d && d[1] < 420) { await d[0].update({ [`flags.${MOD}.trap`]: t.getFlag(MOD, "trap") });
+    await t.update({ x: Math.round((d[0].c[0] + d[0].c[2]) / 2 - t.width / 2), y: Math.round((d[0].c[1] + d[0].c[3]) / 2 - t.height / 2) }); }   // the tile sits on the door itself
+  else report.doorTrapUnlinked = (report.doorTrapUnlinked ?? []).concat(t.getFlag(MOD, "trap"));
+}
 report.traps = trapTiles.length;
 report.scene = scene.id; report.walls = scene.walls.size; report.notes = scene.notes.size; report.overview = overview.id;
 return report;
