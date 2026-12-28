@@ -23,4 +23,4 @@ Every Yule Krampus copies the Naughty List from the ledgers his imps keep, and c
 - **The cage gate.** The barred gate between the colonnade (9) and the cages (13) opens with a lever on the colonnade side. The children can be led out once it is open.
 - **The Naughty List.** While the List on its lectern is whole, Krampus has Epic Boss Resistance. A creature within 5 feet of the lectern can take an action to tear or burn it, with no check. When it is destroyed, Krampus loses Epic Boss Resistance. The imps in the ledger room (10) know this and will trade it for their lives.
 - **Bells.** The hollow is hung with bells. Any loud fight is heard in the neighboring rooms.
-- **Light.** Dark except the coal brazier (2), the ledger candles (10), the lantern in the cages (13) and the red glow of the List (15).
+- **Light.** Candle stands burn in most rooms. The coal brazier (2), the throne room braziers and the red glow of the List (15) are the only other light.
