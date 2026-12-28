@@ -28,7 +28,8 @@ function attack(name, text, { hit, dice, bonus = "", dtype, range = "melee", rea
     damage: { base: { number: n, denomination: d, bonus: String(bonus), types: [dtype] } }, uses: uses(rech),
     activities: { [id]: { _id: id, type: "attack", activation: act(activation),
       attack: { flat: true, bonus: String(hit), type: { value: range === "melee" ? "melee" : "ranged", classification: "weapon" } },
-      damage: { includeBase: true, parts: [] }, consumption: cons(rech) } } } };
+      // includeBase false: dnd5e adds the ability modifier to base weapon damage, on top of the sheet's number (found 2026-12-28).
+      damage: { includeBase: false, parts: [{ number: n, denomination: d, bonus: String(bonus), types: [dtype] }] }, consumption: cons(rech) } } } };
 }
 function save(name, text, { ability, dc, dice, bonus = "", dtype, onSave = "half", rech = null, activation = "action", tmpl = null }) {
   const id = rid();
