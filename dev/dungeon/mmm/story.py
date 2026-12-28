@@ -2,6 +2,7 @@
 Read-aloud is written from the finished room art (viewed 2026-12-21), not from the prompts.
 Chests: every chest drawn on the map has something in it; 50% locked, 25% trapped (seeded, random.Random(261226))."""
 import json, os, random
+raise SystemExit("Do not rerun: rooms-*.json, encounters-*.json, scene-*.json and lore.md were corrected by hand after the 12/26 game (2026-12-27).")
 HERE = os.path.dirname(os.path.abspath(__file__))
 CODE, NAME = "5LK5-1", "The Haunting of Marrowley Manor"
 DC = 15

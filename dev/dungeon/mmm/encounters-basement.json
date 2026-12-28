@@ -10,7 +10,8 @@
   "silas-grubb": 2,
   "pallbearer-wight": 1,
   "the-spirit-of-yule-yet-to-come": 3,
-  "shrouded-mourner": 1
+  "shrouded-mourner": 1,
+  "ambrose-marrowley": 3
  },
  "rooms": {
   "1": [
@@ -20,6 +21,10 @@
    ]
   ],
   "2": [
+   [
+    "ambrose-marrowley",
+    1
+   ],
    [
     "the-spirit-of-yule-yet-to-come",
     1
@@ -66,7 +71,11 @@
     1,
     0.7
    ],
-   "spotDC": 15
+   "spotDC": 15,
+   "chest": [
+    1580,
+    7175
+   ]
   },
   {
    "room": 2,
@@ -85,7 +94,11 @@
     1,
     0.7
    ],
-   "spotDC": 15
+   "spotDC": 15,
+   "chest": [
+    4545,
+    7190
+   ]
   }
  ],
  "lights": [
