@@ -48,9 +48,14 @@ for (const code of codes) {
     const toks = s.tokens || [], stray = toks.filter(t => !actorIds.has(t.actorId));
     ok(toks.length > 0 && stray.length === 0, `${code} scene "${s.name}": ${toks.length} tokens, ${stray.length} not linked to an adventure monster`);
     ok(toks.every(t => t.hidden), `${code} scene "${s.name}": all tokens hidden`);
-    ok(!s.flags?.stairways || !(s.flags.stairways.data || []).length, `${code} scene "${s.name}": no stairways shipped`);
+    // Only floor links between this dungeon's own floors may ship; the landing entrance never does (5LK5-1, 2026-12-28)
+    const stairs = s.flags?.stairways?.data || [], others = (a.scenes || []).filter(x => x._id !== s._id);
+    const badStairs = stairs.filter(r => r.flags?.[MOD]?.role !== "floor-link" || (() => { const d = others.find(x => x._id === r.scene);
+      return !d || (d.flags?.stairways?.data || []).filter(q => q.name === r.name && q.scene === s._id).length !== 1; })());
+    ok(badStairs.length === 0, `${code} scene "${s.name}": ${stairs.length} stairways, ${badStairs.length} not a matched link to another floor`);
     const traps = (s.tiles || []).filter(t => t.flags?.[MOD]?.role === "trap");
-    ok(traps.length > 0 && traps.every(t => t.hidden && t.flags?.["monks-active-tiles"]?.active !== false),
+    const trapTotal = (a.scenes || []).reduce((n, x) => n + (x.tiles || []).filter(t => t.flags?.[MOD]?.role === "trap").length, 0);   // a floor may have none, the dungeon may not
+    ok(trapTotal > 0 && traps.every(t => t.hidden && t.flags?.["monks-active-tiles"]?.active !== false),
       `${code} scene "${s.name}": ${traps.length} trap tiles, all hidden and armed`);
   }
   const clash = [a, ...(a.actors || []), ...(a.items || []), ...(a.journal || []), ...(a.scenes || [])].filter(d => allIds.has(d._id) && d !== a);
