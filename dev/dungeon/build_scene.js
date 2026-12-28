@@ -4,6 +4,7 @@
 //   other modules: add mod: "<module id>" (default faight-beyond-the-last-torch)
 // Grid: 70 px = 2.5 ft from 5LGX-1 on (the map art stays 140 px = 5 ft; a Medium token fills one 70 px square).
 //   Pass cfg.gridPx: 140, cfg.gridFt: 5 for the old 5-ft grid.
+// 5LK5-1 Marrowley Manor uses gridPx: 140, gridFt: 2.5 (John, 2026-12-28): its props were drawn about twice size, so the grid was doubled instead.
 // Needs: <key>/scene.json (scenedata.py), optional <key>/water.json (water.py), <key>/rooms.json, <key>/lore.md, map tiles assets/scenes/<slug>/<slug>-q{ix}{iy}.webp,
 // monster actors flagged {adventure: code, slug}, items flagged {adventure: code, room}.
 const MOD = cfg.mod || "faight-beyond-the-last-torch";   // module id: pass cfg.mod for other modules (e.g. "faight-anchester-by-torchlight")

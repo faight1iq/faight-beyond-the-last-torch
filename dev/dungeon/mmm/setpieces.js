@@ -8,6 +8,6 @@ if (!sc) throw new Error("5LK5-1 basement scene not found");
 const old = sc.lights.filter(l => l.getFlag(MOD, "role") === "clock-weight").map(l => l.id);
 if (old.length) await sc.deleteEmbeddedDocuments("AmbientLight", old);
 const W = [[3533, 6130], [3610, 6150], [3682, 6130]];   // measured on the finished art, 2026-12-27
-await sc.createEmbeddedDocuments("AmbientLight", W.map(([x, y], i) => ({ x, y, config: { dim: 7.5, bright: 2.5, color: "#7fb4ff", alpha: 0.5, animation: { type: "pulse", speed: 2, intensity: 4 } },
+await sc.createEmbeddedDocuments("AmbientLight", W.map(([x, y], i) => ({ x, y, config: { dim: 5, bright: 2, color: "#7fb4ff", alpha: 0.5, animation: { type: "pulse", speed: 2, intensity: 4 } },
   flags: { [MOD]: { role: "clock-weight", n: i + 1, room: 2 } } })));
 return { weights: sc.lights.filter(l => l.getFlag(MOD, "role") === "clock-weight").length };
