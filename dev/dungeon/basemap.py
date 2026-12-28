@@ -28,6 +28,8 @@ THEMES = {
     "yule": dict(wall_tint=(0.74, 0.76, 0.82), bevel=(196, 204, 214), dust=(230, 238, 248), dust_amt=0.12, rock=(14, 14, 17), col_r=0.17),
     # 5LK5-1 Marrowley Manor: dark wood floors, frost-rimed grey brick walls, a light frost dust
     "manor": dict(wall_tint=(0.74, 0.74, 0.80), bevel=(184, 190, 200), dust=(226, 232, 242), dust_amt=0.07, rock=(10, 10, 13), col_r=0.17),
+    # 5LKC-1 Vault of the Last Midnight: dark slate with thin brass inlay, blue-grey stone walls with a brass edge
+    "clockwork": dict(wall_tint=(0.74, 0.76, 0.82), bevel=(176, 142, 84), dust=(150, 146, 140), dust_amt=0.08, rock=(9, 10, 15), col_r=0.17),
     "sand":  dict(wall_tint=(0.80, 0.72, 0.62), bevel=(196, 170, 132), dust=(214, 186, 140), dust_amt=0.22, rock=(22, 18, 14)),
 }
 

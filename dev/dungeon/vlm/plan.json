@@ -1,0 +1,71 @@
+{
+ "code": "5LKC-1",
+ "name": "Vault of the Last Midnight",
+ "slug": "vault-of-the-last-midnight",
+ "theme": "clockwork",
+ "seed": 1202270800,
+ "override": "Original New Year's Eve adventure (John, 2026-12-27: a holiday dungeon around Time and Clocks). Only the Watabou layout is used; its title, story and notes are replaced. The two barred doors (Watabou type 7) are locked doors. Rooms are renumbered in play order: rooms 1-12 are the hours, 13 the boss, 14 the vault, 15 the way out.",
+ "prompt_style": "Objects are modeled 3D assets from a modern dark-fantasy video game (Unreal Engine 5), seen from directly above, each casting a soft dark contact shadow onto the floor. The underground vault of an old clockmakers' guild: dark oak, aged brass, iron, glass, brass gears, coiled springs, clock faces and hands, midnight-blue cloth, a few unlit paper lanterns and scraps of New Year streamers.",
+ "rooms": {
+  "1": {
+   "name": "One O'Clock: The Guild Door",
+   "art": "a guild entrance hall: two tall longcase clocks standing against the west wall north of its door, a visitors' bench and a small desk with an open ledger against the west wall south of its door, a coat rack, umbrella stand, two crates and a barrel in the southwest corner, a fallen paper lantern and a few streamers."
+  },
+  "2": {
+   "name": "Two O'Clock: The Founder's Rotunda",
+   "art": "a round memorial room: a bronze statue of a robed clockmaker holding a pocket watch on a small round plinth in the exact center, four small stone benches around the wall, dried flower wreaths, two iron candelabra with lit candles, three brass urns."
+  },
+  "3": {
+   "name": "Three O'Clock: The Small Dial",
+   "art": "a round hub room: a thin flat brass clock dial ring set into the floor at the center, four small brass lamp posts near the wall between the doorways, a toppled stool, a toolbox, a small stack of ledgers, scattered gears."
+  },
+  "4": {
+   "name": "Four O'Clock: The Cuckoo Round",
+   "art": "a large round workshop of cuckoo clocks: about ten carved wooden cuckoo clocks and little chalet houses standing against the curved wall, two worktables with half-painted wooden birds, paint pots, wood shavings, three stools, a crate of brass feathers, a birdcage."
+  },
+  "5": {
+   "name": "Five O'Clock: The Assembly Floor",
+   "art": "a clock assembly workshop: six wooden workbenches with vices, brass gears and tools set along the walls and two in the middle, racks of clock hands as long as swords against the walls, stools, crates of springs, a small lathe, a pallet of brass plates, oil cans."
+  },
+  "6": {
+   "name": "Six O'Clock: The Parts Store",
+   "art": "a storeroom: tall shelves of labeled drawers along the north and south walls, a wooden cabinet, crates of gears, a barrel of springs, coils of brass wire, an iron-bound chest against the east wall, a stepladder."
+  },
+  "7": {
+   "name": "Seven O'Clock: The Sundial Chapel",
+   "art": "a small round chapel: a flat round stone sundial with a bronze pointer in the exact center, four short wooden pews facing it along the curved wall, a small altar with lit candles against the north wall, brass sun emblems, two urns."
+  },
+  "8": {
+   "name": "Eight O'Clock: The Keymaster's Office",
+   "art": "an office: a heavy oak desk with papers and an open ledger near the south wall, a chair behind it, a key rack and a filing cabinet against the north wall, a bookcase, a small rug, a locked iron strongbox in the southwest corner, a wastebasket, a wall clock."
+  },
+  "9": {
+   "name": "Nine O'Clock: The Great Dial",
+   "art": "a grand round hall: a wide thin flat brass clock dial with twelve hour marks inlaid in the floor around the center, twelve small brass hour posts spaced around the curved wall (none in front of a doorway), four broken pendulum weights on the floor, a toppled ladder, a coil of chain, broken glass."
+  },
+  "10": {
+   "name": "Ten O'Clock: The Bell Foundry",
+   "art": "a bell foundry: a brick casting pit with a bronze bell in it at the center, a brick furnace with glowing coals against the north half of the west wall, five finished bronze bells of different sizes on wooden pallets along the walls, tongs and hammers on a rack, sacks of clay, a workbench, ingots, a water trough."
+  },
+  "11": {
+   "name": "Eleven O'Clock: The Night Watch",
+   "art": "a small guards' bunkroom: two beds against the west wall, a wooden trunk at the foot of one bed, a weapon rack against the north wall, a small round card table with two chairs, a wardrobe against the south wall, a pot-bellied stove."
+  },
+  "12": {
+   "name": "Twelve O'Clock: The Hourglass Rotunda",
+   "art": "a round room of hourglasses: six large wooden-framed hourglasses standing around the curved wall, two of them broken and spilling heaps of pale sand, a small table with little sand timers in the center, sacks of sand, a broom, a shovel."
+  },
+  "13": {
+   "name": "The Thirteenth Hour",
+   "art": "a throne hall: a tattered royal throne built from clock hands and gears against the middle of the south half of the west wall, one very large glowing golden hourglass in a brass frame standing in the northeast part of the room clear of the walls, a broken midnight-blue carpet, six iron candelabra with lit candles along the walls, heaps of torn calendar pages, fallen clock faces, two broken stone columns lying along the north wall."
+  },
+  "14": {
+   "name": "The Vault of Years",
+   "art": "a round treasure vault: an ornate brass-bound chest on a low dais against the north wall, shelves of labeled glass jars that glow faintly gold around the curved wall, three small coin sacks, a reading stand with a huge book, two brass urns, a small locked coffer against the east wall."
+  },
+  "15": {
+   "name": "The Dawn Gate",
+   "art": "a gatehouse room: a small guild fireworks store with four crates of rockets and paper firecrackers along the north wall, two barrels, rolled banners, a rack of unlit paper lanterns against the south wall, a small table with glasses and a bottle, scattered confetti."
+  }
+ }
+}
