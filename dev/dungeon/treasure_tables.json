@@ -1,0 +1,1543 @@
+{
+ "_about": "Tables for treasure.py. Names are exact dnd5e 5.3 compendium names, except the Wonders, which are our own. A family (Weapon +1, Figurine of Wondrous Power) counts as one entry, then a second roll picks the exact item.",
+ "healing": {
+  "common": [
+   [
+    "Potion of Healing",
+    4
+   ],
+   [
+    "scroll:Cure Wounds",
+    3
+   ],
+   [
+    "scroll:Healing Word",
+    2
+   ],
+   [
+    "scroll:Goodberry",
+    1
+   ]
+  ],
+  "uncommon": [
+   [
+    "scroll:Lesser Restoration",
+    3
+   ],
+   [
+    "Potion of Healing (Greater)",
+    2
+   ],
+   [
+    "scroll:Prayer of Healing",
+    2
+   ],
+   [
+    "scroll:Mass Healing Word",
+    2
+   ],
+   [
+    "scroll:Aid",
+    1
+   ],
+   [
+    "scroll:Protection from Poison",
+    1
+   ],
+   [
+    "scroll:Remove Curse",
+    1
+   ],
+   [
+    "scroll:Revivify",
+    1
+   ]
+  ],
+  "rare": [
+   [
+    "scroll:Greater Restoration",
+    3
+   ],
+   [
+    "scroll:Mass Cure Wounds",
+    2
+   ],
+   [
+    "Potion of Healing (Superior)",
+    2
+   ],
+   [
+    "Elixir of Health",
+    1
+   ],
+   [
+    "scroll:Death Ward",
+    1
+   ]
+  ]
+ },
+ "common_consumables": [
+  "Potion of Climbing",
+  "Bead of Nourishment"
+ ],
+ "wonders": [
+  {
+   "name": "Lantern Moth Jar",
+   "img": "icons/consumables/potions/bottle-round-empty-glass.webp",
+   "text": "A moth of pale light sleeps in this glass jar. As a Magic action you can wake it to shed Dim Light in a 15-foot radius for 8 hours. Once woken, it must sleep until the next dawn."
+  },
+  {
+   "name": "Whispering Shell",
+   "img": "icons/equipment/finger/ring-shell-white-blue.webp",
+   "text": "You can speak up to 25 words into this shell. The next creature to hold it to an ear hears them once, in your voice, and the shell is then empty."
+  },
+  {
+   "name": "Neverdull Whetstone",
+   "img": "icons/commodities/gems/gem-rough-cushion-white.webp",
+   "text": "A blade drawn along this stone cleans itself of blood, rust and grime, and does not rust for 24 hours."
+  },
+  {
+   "name": "Cartographer's Quill",
+   "img": "icons/tools/scribal/ink-quill-red.webp",
+   "text": "Once per Long Rest, this quill draws an accurate map of every place you walked through in the last hour. You supply the paper."
+  },
+  {
+   "name": "Homesick Compass",
+   "img": "icons/tools/navigation/watch-pocket-gold.webp",
+   "text": "The needle of this compass always points toward the place its holder last finished a Long Rest."
+  },
+  {
+   "name": "Tidy Glove",
+   "img": "icons/equipment/hand/glove-tooled-leather-blue.webp",
+   "text": "While wearing this glove you can use an action to fold, sort, stack or wipe clean every loose object within 5 feet of you that no one is holding."
+  },
+  {
+   "name": "Coin of Second Thoughts",
+   "img": "icons/equipment/neck/amulet-round-engraved-gold.webp",
+   "text": "Once per Long Rest, when you fail an Intelligence or Wisdom check, you can flip this coin. On heads, reroll the check and use the new roll."
+  },
+  {
+   "name": "Dry Boots Charm",
+   "img": "icons/equipment/neck/amulet-carved-stone-spiral-blue.webp",
+   "text": "Your clothing and boots stay dry and mud-free while you wear this charm, even under water."
+  },
+  {
+   "name": "Bell of Gentle Waking",
+   "img": "icons/tools/instruments/bell-brass.webp",
+   "text": "Set this bell for any hour. It rings only in the ears of creatures you choose within 30 feet and wakes them without a sound that others can hear."
+  },
+  {
+   "name": "Ember Thimble",
+   "img": "icons/magic/fire/flame-burning-campfire-orange.webp",
+   "text": "While you wear this thimble you can light or put out a candle, torch or campfire you touch, using a Bonus Action."
+  },
+  {
+   "name": "Story Candle",
+   "img": "icons/sundries/lights/candle-unlit-tan.webp",
+   "text": "While this candle burns, its shadows act out any story told beside it. It never burns down, but it goes out if the teller lies about a fact in the tale."
+  },
+  {
+   "name": "Fisher's Lucky Hook",
+   "img": "icons/equipment/neck/necklace-hook-brown.webp",
+   "text": "A line baited with this hook always brings up enough fish to feed one creature for a day after 10 minutes of fishing. It works once per day."
+  },
+  {
+   "name": "Button of Borrowed Finery",
+   "img": "icons/equipment/back/cloak-collared-blue.webp",
+   "text": "Pinned to any garment, this button makes the garment look well cut, clean and expensive. The change is illusory and does not hold up to touch."
+  },
+  {
+   "name": "Honest Dice",
+   "img": "icons/sundries/gaming/dice-runed-brown.webp",
+   "text": "These two dice grow hot in the hand of anyone who tries to cheat with them."
+  },
+  {
+   "name": "Peddler's Folding Stool",
+   "img": "icons/containers/bags/sack-simple-leather-brown.webp",
+   "text": "A palm-sized square of wood that unfolds, as an action, into a sturdy chair for one creature, or folds back again."
+  },
+  {
+   "name": "Rain Caller Whistle",
+   "img": "icons/tools/instruments/horn-flared-wood.webp",
+   "text": "Once per day, blowing this whistle brings a light rain over a 30-foot radius for 1 minute, outdoors or in. It puts out unprotected flames."
+  },
+  {
+   "name": "Mask of the Quiet Smile",
+   "img": "icons/equipment/head/headwrap-cloth-white.webp",
+   "text": "While you wear this cloth mask, others see your face as calm and pleasant, whatever you feel. You have Advantage on Charisma (Deception) checks to hide fear."
+  },
+  {
+   "name": "Traveling Inkwell",
+   "img": "icons/consumables/potions/bottle-round-corked-blue.webp",
+   "text": "This inkwell never spills or runs dry, and its ink can be made invisible until you speak a word chosen when writing."
+  },
+  {
+   "name": "Miner's Glowing Chalk",
+   "img": "icons/magic/lightning/orb-ball-blue.webp",
+   "text": "Marks made with this chalk glow faintly for 24 hours, but only creatures you name while drawing can see the glow."
+  },
+  {
+   "name": "Spectacles of Fine Print",
+   "img": "icons/tools/scribal/spectacles-glasses.webp",
+   "text": "While wearing these spectacles you can read text of any size, however faded, and you have Advantage on checks to spot a forged document."
+  },
+  {
+   "name": "Feather of Soft Landing",
+   "img": "icons/commodities/materials/feather-blue-grey.webp",
+   "text": "When you fall, you can use a Reaction to snap this feather and take no damage from the fall, up to 60 feet. The feather is destroyed."
+  },
+  {
+   "name": "Knot of Holding Fast",
+   "img": "icons/equipment/neck/necklace-simple-mushroom-red.webp",
+   "text": "Tie this cord into any rope. The rope's knots cannot slip, and the DC to escape or untie them rises by 2."
+  },
+  {
+   "name": "Pocket Mirror of Yesterday",
+   "img": "icons/sundries/survival/mirror-plain.webp",
+   "text": "Once per day, this mirror shows for 1 minute what it would have reflected in this same spot 24 hours ago, without sound."
+  },
+  {
+   "name": "Mending Needle",
+   "img": "icons/tools/hand/needle-grey.webp",
+   "text": "This needle sews by itself. Over a Short Rest it repairs any tears in one garment, sail, tent or sack."
+  },
+  {
+   "name": "Beastfriend Biscuit Tin",
+   "img": "icons/equipment/finger/ring-band-copper.webp",
+   "text": "Once per day this tin holds one fresh biscuit. A Beast that eats it is Friendly to the giver for 1 hour or until harmed."
+  },
+  {
+   "name": "Watchman's Third Eye",
+   "img": "icons/equipment/finger/ring-eye-gold-red.webp",
+   "text": "Set this ring on a door, window or tent flap. For 8 hours it grows warm in the hand of the last creature to wear it whenever the opening is used."
+  },
+  {
+   "name": "Songbird Brooch",
+   "img": "icons/commodities/biological/wing-bird-white.webp",
+   "text": "This brooch remembers one tune up to 5 minutes long and hums it on command."
+  },
+  {
+   "name": "Grave-Dirt Pouch",
+   "img": "icons/containers/bags/sack-simple-leather-brown.webp",
+   "text": "Once per Long Rest, throw a pinch at a creature within 5 feet. If it is Undead, it glows with Dim Light for 1 minute and cannot benefit from being Invisible."
+  },
+  {
+   "name": "Warmstone",
+   "img": "icons/commodities/gems/gem-rough-cushion-white.webp",
+   "text": "Held or pocketed, this smooth stone keeps its bearer comfortable in cold as low as 0 degrees Fahrenheit and dries wet clothing in 10 minutes."
+  },
+  {
+   "name": "Spyglass of Names",
+   "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+   "text": "Look at a ship, inn or building through this glass and you see the name its owner gave it, written in the air above."
+  },
+  {
+   "name": "Bookmark of the Patient Reader",
+   "img": "icons/sundries/books/book-worn-brown.webp",
+   "text": "Slipped into a book, this ribbon opens it at any subject you name, if the book mentions it."
+  },
+  {
+   "name": "Locket of Kept Light",
+   "img": "icons/equipment/neck/pendant-bronze-gem-blue.webp",
+   "text": "This locket stores up to 1 hour of daylight. Opened, it sheds Bright Light in a 10-foot radius. It is not sunlight for creatures harmed by it."
+  },
+  {
+   "name": "Hat of Small Surprises",
+   "img": "icons/equipment/head/hat-belted-simple.webp",
+   "text": "Once per day, reach into this hat and draw out one nonmagical trinket worth 1 cp or less that fits in your hand. It vanishes at dawn."
+  },
+  {
+   "name": "Cook's Honest Spoon",
+   "img": "icons/consumables/potions/potion-bottle-corked-white.webp",
+   "text": "Food or drink stirred with this spoon turns the spoon black if it holds poison."
+  }
+ ],
+ "pool": {
+  "uncommon": {
+   "Adamantine Armor": [
+    "Adamantine Breastplate",
+    "Adamantine Chain Mail",
+    "Adamantine Chain Shirt",
+    "Adamantine Half Plate Armor",
+    "Adamantine Plate Armor",
+    "Adamantine Scale Mail",
+    "Adamantine Splint Armor"
+   ],
+   "Amulet of Proof against Detection and Location": [
+    "Amulet of Proof against Detection and Location"
+   ],
+   "Bag of Holding": [
+    "Bag of Holding"
+   ],
+   "Bag of Tricks": [
+    "Gray Bag of Tricks",
+    "Rust Bag of Tricks",
+    "Tan Bag of Tricks"
+   ],
+   "Boots of Elvenkind": [
+    "Boots of Elvenkind"
+   ],
+   "Boots of Striding and Springing": [
+    "Boots of Striding and Springing"
+   ],
+   "Boots of the Winterlands": [
+    "Boots of the Winterlands"
+   ],
+   "Bracers of Archery": [
+    "Bracers of Archery"
+   ],
+   "Brooch of Shielding": [
+    "Brooch of Shielding"
+   ],
+   "Broom of Flying": [
+    "Broom of Flying"
+   ],
+   "Circlet of Blasting": [
+    "Circlet of Blasting"
+   ],
+   "Cloak of Elvenkind": [
+    "Cloak of Elvenkind"
+   ],
+   "Cloak of Protection": [
+    "Cloak of Protection"
+   ],
+   "Cloak of the Manta Ray": [
+    "Cloak of the Manta Ray"
+   ],
+   "Decanter of Endless Water": [
+    "Decanter of Endless Water"
+   ],
+   "Deck of Illusions": [
+    "Deck of Illusions"
+   ],
+   "Dust of Disappearance": [
+    "Dust of Disappearance"
+   ],
+   "Dust of Dryness": [
+    "Dust of Dryness"
+   ],
+   "Efficient Quiver": [
+    "Efficient Quiver"
+   ],
+   "Elemental Gem": [
+    "Elemental Gem (Blue Sapphire)",
+    "Elemental Gem (Emerald)",
+    "Elemental Gem (Red Corundum)",
+    "Elemental Gem (Yellow Diamond)"
+   ],
+   "Eversmoking Bottle": [
+    "Eversmoking Bottle"
+   ],
+   "Eyes of Charming": [
+    "Eyes of Charming"
+   ],
+   "Eyes of Minute Seeing": [
+    "Eyes of Minute Seeing"
+   ],
+   "Eyes of the Eagle": [
+    "Eyes of the Eagle"
+   ],
+   "Feather Token": [
+    "Feather Token (Anchor)",
+    "Feather Token (Fan)",
+    "Feather Token (Tree)"
+   ],
+   "Figurine of Wondrous Power": [
+    "Silver Raven"
+   ],
+   "Gauntlets of Ogre Power": [
+    "Gauntlets of Ogre Power"
+   ],
+   "Gem of Brightness": [
+    "Gem of Brightness"
+   ],
+   "Gloves of Missile Snaring": [
+    "Gloves of Missile Snaring"
+   ],
+   "Gloves of Swimming and Climbing": [
+    "Gloves of Swimming and Climbing"
+   ],
+   "Gloves of Thievery": [
+    "Gloves of Thievery"
+   ],
+   "Goggles of Night": [
+    "Goggles of Night"
+   ],
+   "Hat of Disguise": [
+    "Hat of Disguise"
+   ],
+   "Headband of Intellect": [
+    "Headband of Intellect"
+   ],
+   "Helm of Comprehending Languages": [
+    "Helm of Comprehending Languages"
+   ],
+   "Helm of Telepathy": [
+    "Helm of Telepathy"
+   ],
+   "Immovable Rod": [
+    "Immovable Rod"
+   ],
+   "Javelin of Lightning": [
+    "Javelin of Lightning"
+   ],
+   "Lantern of Revealing": [
+    "Lantern of Revealing"
+   ],
+   "Medallion of Thoughts": [
+    "Medallion of Thoughts"
+   ],
+   "Mithral Armor": [
+    "Mithral Breastplate",
+    "Mithral Chain Mail",
+    "Mithral Chain Shirt",
+    "Mithral Half Plate Armor",
+    "Mithral Plate Armor",
+    "Mithral Scale Mail",
+    "Mithral Splint Armor"
+   ],
+   "Necklace of Adaptation": [
+    "Necklace of Adaptation"
+   ],
+   "Oil of Slipperiness": [
+    "Oil of Slipperiness"
+   ],
+   "Pearl of Power": [
+    "Pearl of Power"
+   ],
+   "Periapt of Health": [
+    "Periapt of Health"
+   ],
+   "Periapt of Wound Closure": [
+    "Periapt of Wound Closure"
+   ],
+   "Pipes of Haunting": [
+    "Pipes of Haunting"
+   ],
+   "Pipes of the Sewers": [
+    "Pipes of the Sewers"
+   ],
+   "Potion of Animal Friendship": [
+    "Potion of Animal Friendship"
+   ],
+   "Potion of Giant Strength": [
+    "Potion of Giant Strength (Hill)"
+   ],
+   "Potion of Growth": [
+    "Potion of Growth"
+   ],
+   "Potion of Resistance": [
+    "Potion of Resistance"
+   ],
+   "Potion of Water Breathing": [
+    "Potion of Water Breathing"
+   ],
+   "Ring of Jumping": [
+    "Ring of Jumping"
+   ],
+   "Ring of Mind Shielding": [
+    "Ring of Mind Shielding"
+   ],
+   "Ring of Swimming": [
+    "Ring of Swimming"
+   ],
+   "Ring of Warmth": [
+    "Ring of Warmth"
+   ],
+   "Ring of Water Walking": [
+    "Ring of Water Walking"
+   ],
+   "Robe of Useful Items": [
+    "Robe of Useful Items"
+   ],
+   "Rope of Climbing": [
+    "Rope of Climbing"
+   ],
+   "Sending Stones": [
+    "Sending Stones"
+   ],
+   "Sentinel Shield": [
+    "Sentinel Shield"
+   ],
+   "Shield +1": [
+    "Shield +1"
+   ],
+   "Slippers of Spider Climbing": [
+    "Slippers of Spider Climbing"
+   ],
+   "Staff of the Python": [
+    "Staff of the Python"
+   ],
+   "Stone of Good Luck (Luckstone)": [
+    "Stone of Good Luck (Luckstone)"
+   ],
+   "Wand of Magic Detection": [
+    "Wand of Magic Detection"
+   ],
+   "Wand of Magic Missiles": [
+    "Wand of Magic Missiles"
+   ],
+   "Wand of Secrets": [
+    "Wand of Secrets"
+   ],
+   "Wand of Web": [
+    "Wand of Web"
+   ],
+   "Weapon +1": [
+    "Battleaxe +1",
+    "Dagger +1",
+    "Flail +1",
+    "Glaive +1",
+    "Greataxe +1",
+    "Greatsword +1",
+    "Halberd +1",
+    "Hand Crossbow +1",
+    "Handaxe +1",
+    "Heavy Crossbow +1",
+    "Javelin +1",
+    "Light Crossbow +1",
+    "Longbow +1",
+    "Longsword +1",
+    "Mace +1",
+    "Maul +1",
+    "Morningstar +1",
+    "Pike +1",
+    "Quarterstaff +1",
+    "Rapier +1",
+    "Scimitar +1",
+    "Shortbow +1",
+    "Shortsword +1",
+    "Spear +1",
+    "Trident +1",
+    "War Pick +1",
+    "Warhammer +1",
+    "Whip +1"
+   ],
+   "Wind Fan": [
+    "Wind Fan"
+   ],
+   "Winged Boots": [
+    "Winged Boots"
+   ]
+  },
+  "rare": {
+   "Amulet of Health": [
+    "Amulet of Health"
+   ],
+   "Armor +1": [
+    "Breastplate +1",
+    "Chain Mail +1",
+    "Chain Shirt +1",
+    "Half Plate Armor +1",
+    "Leather Armor +1",
+    "Plate Armor +1",
+    "Scale Mail +1",
+    "Splint Armor +1",
+    "Studded Leather Armor +1"
+   ],
+   "Armor of Resistance": [
+    "Breastplate Armor of Resistance",
+    "Chain Mail Armor of Resistance",
+    "Chain Shirt Armor of Resistance",
+    "Half Plate Armor of Resistance",
+    "Leather Armor of Resistance",
+    "Plate Armor of Resistance",
+    "Scale Mail Armor of Resistance",
+    "Splint Armor of Resistance",
+    "Studded Leather Armor of Resistance"
+   ],
+   "Arrow-Catching Shield": [
+    "Arrow-Catching Shield"
+   ],
+   "Bag of Beans": [
+    "Bag of Beans"
+   ],
+   "Bead of Force": [
+    "Bead of Force"
+   ],
+   "Belt of Dwarvenkind": [
+    "Belt of Dwarvenkind"
+   ],
+   "Belt of Giant Strength": [
+    "Belt of Giant Strength (hill)"
+   ],
+   "Boots of Levitation": [
+    "Boots of Levitation"
+   ],
+   "Boots of Speed": [
+    "Boots of Speed"
+   ],
+   "Bracers of Defense": [
+    "Bracers of Defense"
+   ],
+   "Cape of the Mountebank": [
+    "Cape of the Mountebank"
+   ],
+   "Chime of Opening": [
+    "Chime of Opening"
+   ],
+   "Cloak of Displacement": [
+    "Cloak of Displacement"
+   ],
+   "Cloak of the Bat": [
+    "Cloak of the Bat"
+   ],
+   "Cube of Force": [
+    "Cube of Force"
+   ],
+   "Dagger of Venom": [
+    "Dagger of Venom"
+   ],
+   "Dimensional Shackles": [
+    "Dimensional Shackles"
+   ],
+   "Dragon Slayer": [
+    "Dragon Slayer Greatsword",
+    "Dragon Slayer Longsword",
+    "Dragon Slayer Rapier",
+    "Dragon Slayer Scimitar",
+    "Dragon Slayer Shortsword"
+   ],
+   "Elemental Summoner": [
+    "Bowl of Commanding Water Elementals",
+    "Brazier of Commanding Fire Elementals",
+    "Censer of Controlling Air Elementals",
+    "Stone of Controlling Earth Elementals"
+   ],
+   "Elixir of Health": [
+    "Elixir of Health"
+   ],
+   "Elven Chain": [
+    "Elven Chain"
+   ],
+   "Feather Token": [
+    "Feather Token (Bird)",
+    "Feather Token (Swan Boat)",
+    "Feather Token (Whip)"
+   ],
+   "Figurine of Wondrous Power": [
+    "Bronze Griffon",
+    "Ebony Fly",
+    "Golden Lions",
+    "Ivory Goats",
+    "Marble Elephant",
+    "Onyx Dog",
+    "Serpentine Owl"
+   ],
+   "Flame Tongue": [
+    "Flame Tongue Greatsword",
+    "Flame Tongue Longsword",
+    "Flame Tongue Rapier",
+    "Flame Tongue Scimitar",
+    "Flame Tongue Shortsword"
+   ],
+   "Folding Boat": [
+    "Folding Boat"
+   ],
+   "Gem of Seeing": [
+    "Gem of Seeing"
+   ],
+   "Giant Slayer": [
+    "Giant Slayer Battleaxe",
+    "Giant Slayer Greataxe",
+    "Giant Slayer Greatsword",
+    "Giant Slayer Handaxe",
+    "Giant Slayer Longsword",
+    "Giant Slayer Rapier",
+    "Giant Slayer Scimitar",
+    "Giant Slayer Shortsword"
+   ],
+   "Glamoured Studded Leather": [
+    "Glamoured Studded Leather"
+   ],
+   "Helm of Teleportation": [
+    "Helm of Teleportation"
+   ],
+   "Horn of Blasting": [
+    "Horn of Blasting"
+   ],
+   "Horn of Valhalla": [
+    "Brass Horn of Valhalla",
+    "Silver Horn of Valhalla"
+   ],
+   "Instant Fortress": [
+    "Instant Fortress"
+   ],
+   "Ioun Stone": [
+    "Ioun Stone of Awareness",
+    "Ioun Stone of Protection",
+    "Ioun Stone of Reserve",
+    "Ioun Stone of Sustenance"
+   ],
+   "Iron Bands": [
+    "Iron Bands"
+   ],
+   "Mace of Disruption": [
+    "Mace of Disruption"
+   ],
+   "Mace of Terror": [
+    "Mace of Terror"
+   ],
+   "Mantle of Spell Resistance": [
+    "Mantle of Spell Resistance"
+   ],
+   "Necklace of Fireballs": [
+    "Necklace of Fireballs"
+   ],
+   "Necklace of Prayer Beads": [
+    "Necklace of Prayer Beads"
+   ],
+   "Oil of Etherealness": [
+    "Oil of Etherealness"
+   ],
+   "Periapt of Proof against Poison": [
+    "Periapt of Proof against Poison"
+   ],
+   "Portable Hole": [
+    "Portable Hole"
+   ],
+   "Potion of Clairvoyance": [
+    "Potion of Clairvoyance"
+   ],
+   "Potion of Diminution": [
+    "Potion of Diminution"
+   ],
+   "Potion of Gaseous Form": [
+    "Potion of Gaseous Form"
+   ],
+   "Potion of Giant Strength": [
+    "Potion of Giant Strength (Fire)",
+    "Potion of Giant Strength (Frost)",
+    "Potion of Giant Strength (Stone)"
+   ],
+   "Potion of Heroism": [
+    "Potion of Heroism"
+   ],
+   "Potion of Invisibility": [
+    "Potion of Invisibility"
+   ],
+   "Potion of Invulnerability": [
+    "Potion of Invulnerability"
+   ],
+   "Potion of Mind Reading": [
+    "Potion of Mind Reading"
+   ],
+   "Ring of Animal Influence": [
+    "Ring of Animal Influence"
+   ],
+   "Ring of Evasion": [
+    "Ring of Evasion"
+   ],
+   "Ring of Feather Falling": [
+    "Ring of Feather Falling"
+   ],
+   "Ring of Free Action": [
+    "Ring of Free Action"
+   ],
+   "Ring of Protection": [
+    "Ring of Protection"
+   ],
+   "Ring of Resistance": [
+    "Ring of Resistance"
+   ],
+   "Ring of Spell Storing": [
+    "Ring of Spell Storing"
+   ],
+   "Ring of X-ray Vision": [
+    "Ring of X-ray Vision"
+   ],
+   "Ring of the Ram": [
+    "Ring of the Ram"
+   ],
+   "Robe of Eyes": [
+    "Robe of Eyes"
+   ],
+   "Rod of Rulership": [
+    "Rod of Rulership"
+   ],
+   "Rope of Entanglement": [
+    "Rope of Entanglement"
+   ],
+   "Shield +2": [
+    "Shield +2"
+   ],
+   "Staff of Charming": [
+    "Staff of Charming"
+   ],
+   "Staff of Healing": [
+    "Staff of Healing"
+   ],
+   "Staff of Swarming Insects": [
+    "Staff of Swarming Insects"
+   ],
+   "Staff of Withering": [
+    "Staff of Withering"
+   ],
+   "Staff of the Woodlands": [
+    "Staff of the Woodlands"
+   ],
+   "Sun Blade": [
+    "Sun Blade"
+   ],
+   "Vicious Weapon": [
+    "Vicious Battleaxe",
+    "Vicious Dagger",
+    "Vicious Flail",
+    "Vicious Glaive",
+    "Vicious Greataxe",
+    "Vicious Greatsword",
+    "Vicious Halberd",
+    "Vicious Hand Crossbow",
+    "Vicious Handaxe",
+    "Vicious Heavy Crossbow",
+    "Vicious Javelin",
+    "Vicious Light Crossbow",
+    "Vicious Longbow",
+    "Vicious Longsword",
+    "Vicious Mace",
+    "Vicious Maul",
+    "Vicious Morningstar",
+    "Vicious Pike",
+    "Vicious Quarterstaff",
+    "Vicious Rapier",
+    "Vicious Scimitar",
+    "Vicious Shortbow",
+    "Vicious Shortsword",
+    "Vicious Spear",
+    "Vicious Trident",
+    "Vicious War Pick",
+    "Vicious Warhammer",
+    "Vicious Whip"
+   ],
+   "Wand of Binding": [
+    "Wand of Binding"
+   ],
+   "Wand of Enemy Detection": [
+    "Wand of Enemy Detection"
+   ],
+   "Wand of Fear": [
+    "Wand of Fear"
+   ],
+   "Wand of Fireballs": [
+    "Wand of Fireballs"
+   ],
+   "Wand of Lightning Bolts": [
+    "Wand of Lightning Bolts"
+   ],
+   "Wand of Paralysis": [
+    "Wand of Paralysis"
+   ],
+   "Wand of Wonder": [
+    "Wand of Wonder"
+   ],
+   "Weapon +2": [
+    "Battleaxe +2",
+    "Dagger +2",
+    "Flail +2",
+    "Glaive +2",
+    "Greataxe +2",
+    "Greatsword +2",
+    "Halberd +2",
+    "Hand Crossbow +2",
+    "Handaxe +2",
+    "Heavy Crossbow +2",
+    "Javelin +2",
+    "Light Crossbow +2",
+    "Longbow +2",
+    "Longsword +2",
+    "Mace +2",
+    "Maul +2",
+    "Morningstar +2",
+    "Pike +2",
+    "Quarterstaff +2",
+    "Rapier +2",
+    "Scimitar +2",
+    "Shortbow +2",
+    "Shortsword +2",
+    "Spear +2",
+    "Trident +2",
+    "War Pick +2",
+    "Warhammer +2",
+    "Whip +2"
+   ],
+   "Weapon of Life Stealing": [
+    "Greatsword of Life Stealing",
+    "Longsword of Life Stealing",
+    "Rapier of Life Stealing",
+    "Scimitar of Life Stealing",
+    "Shortsword of Life Stealing"
+   ],
+   "Weapon of Wounding": [
+    "Greatsword of Wounding",
+    "Longsword of Wounding",
+    "Rapier of Wounding",
+    "Scimitar of Wounding",
+    "Shortsword of Wounding"
+   ],
+   "Wings of Flying": [
+    "Wings of Flying"
+   ]
+  },
+  "veryRare": {
+   "Ammunition of Slaying": [
+    "Ammunition of Slaying"
+   ],
+   "Amulet of the Planes": [
+    "Amulet of the Planes"
+   ],
+   "Animated Shield": [
+    "Animated Shield"
+   ],
+   "Armor +2": [
+    "Breastplate +2",
+    "Chain Mail +2",
+    "Chain Shirt +2",
+    "Half Plate Armor +2",
+    "Hide Armor +2",
+    "Leather Armor +2",
+    "Padded Armor +2",
+    "Plate Armor +2",
+    "Ring Mail +2",
+    "Scale Mail +2",
+    "Splint Armor +2",
+    "Studded Leather Armor +2"
+   ],
+   "Belt of Giant Strength": [
+    "Belt of Giant Strength (fire)",
+    "Belt of Giant Strength (frost)",
+    "Belt of Giant Strength (stone)"
+   ],
+   "Candle of Invocation": [
+    "Candle of Invocation"
+   ],
+   "Carpet of Flying": [
+    "Carpet of Flying"
+   ],
+   "Clawed Gauntlet": [
+    "Clawed Gauntlet"
+   ],
+   "Cloak of Arachnida": [
+    "Cloak of Arachnida"
+   ],
+   "Crystal Ball": [
+    "Crystal Ball"
+   ],
+   "Dancing Sword": [
+    "Dancing Sword"
+   ],
+   "Dragon Scale Mail": [
+    "Dragon Scale Mail"
+   ],
+   "Dwarven Plate": [
+    "Dwarven Plate"
+   ],
+   "Dwarven Thrower": [
+    "Dwarven Thrower"
+   ],
+   "Efreeti Bottle": [
+    "Efreeti Bottle"
+   ],
+   "Figurine of Wondrous Power": [
+    "Obsidian Steed"
+   ],
+   "Frost Brand": [
+    "Frost Brand"
+   ],
+   "Hat of Many Spells": [
+    "Hat of Many Spells"
+   ],
+   "Helm of Brilliance": [
+    "Helm of Brilliance"
+   ],
+   "Horn of Valhalla": [
+    "Bronze Horn of Valhalla"
+   ],
+   "Ioun Stone": [
+    "Ioun Stone of Absorption",
+    "Ioun Stone of Agility",
+    "Ioun Stone of Fortitude",
+    "Ioun Stone of Insight",
+    "Ioun Stone of Intellect",
+    "Ioun Stone of Leadership",
+    "Ioun Stone of Strength"
+   ],
+   "Manual of Bodily Health": [
+    "Manual of Bodily Health"
+   ],
+   "Manual of Gainful Exercise": [
+    "Manual of Gainful Exercise"
+   ],
+   "Manual of Golems": [
+    "Manual of Golems"
+   ],
+   "Manual of Quickness of Action": [
+    "Manual of Quickness of Action"
+   ],
+   "Marvelous Pigments": [
+    "Marvelous Pigments"
+   ],
+   "Oil of Sharpness": [
+    "Oil of Sharpness"
+   ],
+   "Potion of Flying": [
+    "Potion of Flying"
+   ],
+   "Potion of Giant Strength": [
+    "Potion of Giant Strength (Cloud)"
+   ],
+   "Potion of Longevity": [
+    "Potion of Longevity"
+   ],
+   "Potion of Speed": [
+    "Potion of Speed"
+   ],
+   "Potion of Vitality": [
+    "Potion of Vitality"
+   ],
+   "Quarterstaff of the Acrobat": [
+    "Quarterstaff of the Acrobat"
+   ],
+   "Ring of Regeneration": [
+    "Ring of Regeneration"
+   ],
+   "Ring of Shooting Stars": [
+    "Ring of Shooting Stars"
+   ],
+   "Ring of Telekinesis": [
+    "Ring of Telekinesis"
+   ],
+   "Robe of Scintillating Colors": [
+    "Robe of Scintillating Colors"
+   ],
+   "Robe of Stars": [
+    "Robe of Stars"
+   ],
+   "Rod of Absorption": [
+    "Rod of Absorption"
+   ],
+   "Rod of Alertness": [
+    "Rod of Alertness"
+   ],
+   "Rod of Security": [
+    "Rod of Security"
+   ],
+   "Scimitar of Speed": [
+    "Scimitar of Speed"
+   ],
+   "Shield +3": [
+    "Shield +3"
+   ],
+   "Shield of the Cavalier": [
+    "Shield of the Cavalier"
+   ],
+   "Spellguard Shield": [
+    "Spellguard Shield"
+   ],
+   "Staff of Fire": [
+    "Staff of Fire"
+   ],
+   "Staff of Frost": [
+    "Staff of Frost"
+   ],
+   "Staff of Power": [
+    "Staff of Power"
+   ],
+   "Staff of Striking": [
+    "Staff of Striking"
+   ],
+   "Staff of Thunder and Lightning": [
+    "Staff of Thunder and Lightning"
+   ],
+   "Sword of Sharpness": [
+    "Sword of Sharpness"
+   ],
+   "Thunderous Greatclub": [
+    "Thunderous Greatclub"
+   ],
+   "Tome of Clear Thought": [
+    "Tome of Clear Thought"
+   ],
+   "Tome of Leadership and Influence": [
+    "Tome of Leadership and Influence"
+   ],
+   "Tome of Understanding": [
+    "Tome of Understanding"
+   ],
+   "Wand of Polymorph": [
+    "Wand of Polymorph"
+   ],
+   "Weapon +3": [
+    "Battleaxe +3",
+    "Dagger +3",
+    "Flail +3",
+    "Glaive +3",
+    "Greataxe +3",
+    "Greatsword +3",
+    "Halberd +3",
+    "Hand Crossbow +3",
+    "Handaxe +3",
+    "Heavy Crossbow +3",
+    "Javelin +3",
+    "Light Crossbow +3",
+    "Longbow +3",
+    "Longsword +3",
+    "Mace +3",
+    "Maul +3",
+    "Morningstar +3",
+    "Pike +3",
+    "Quarterstaff +3",
+    "Rapier +3",
+    "Scimitar +3",
+    "Shortbow +3",
+    "Shortsword +3",
+    "Spear +3",
+    "Trident +3",
+    "War Pick +3",
+    "Warhammer +3",
+    "Whip +3"
+   ]
+  },
+  "legendary": {
+   "Apparatus of the Crab": [
+    "Apparatus of the Crab"
+   ],
+   "Armor of Invulnerability": [
+    "Armor of Invulnerability"
+   ],
+   "Belt of Giant Strength": [
+    "Belt of Giant Strength (cloud)",
+    "Belt of Giant Strength (storm)"
+   ],
+   "Cloak of Invisibility": [
+    "Cloak of Invisibility"
+   ],
+   "Crystal Ball": [
+    "Crystal Ball of Mind Reading",
+    "Crystal Ball of Telepathy",
+    "Crystal Ball of True Seeing"
+   ],
+   "Cubic Gate": [
+    "Cubic Gate"
+   ],
+   "Hammer of Thunderbolts": [
+    "Hammer of Thunderbolts"
+   ],
+   "Horn of Valhalla": [
+    "Iron Horn of Valhalla"
+   ],
+   "Ioun Stone": [
+    "Ioun Stone of Greater Absorption",
+    "Ioun Stone of Mastery",
+    "Ioun Stone of Regeneration"
+   ],
+   "Potion of Giant Strength": [
+    "Potion of Giant Strength (Storm)"
+   ],
+   "Ring of Djinni Summoning": [
+    "Ring of Djinni Summoning"
+   ],
+   "Ring of Elemental Command": [
+    "Air Ring of Elemental Command",
+    "Earth Ring of Elemental Command",
+    "Fire Ring of Elemental Command",
+    "Ring of Elemental Command",
+    "Water Ring of Elemental Command"
+   ],
+   "Ring of Invisibility": [
+    "Ring of Invisibility"
+   ],
+   "Ring of Spell Turning": [
+    "Ring of Spell Turning"
+   ],
+   "Robe of the Archmagi": [
+    "Robe of the Archmagi"
+   ],
+   "Rod of Lordly Might": [
+    "Rod of Lordly Might"
+   ],
+   "Rod of Resurrection": [
+    "Rod of Resurrection"
+   ],
+   "Scarab of Protection": [
+    "Scarab of Protection"
+   ],
+   "Sovereign Glue": [
+    "Sovereign Glue"
+   ],
+   "Staff of the Magi": [
+    "Staff of the Magi"
+   ],
+   "Talisman of Pure Good": [
+    "Talisman of Pure Good"
+   ],
+   "Universal Solvent": [
+    "Universal Solvent"
+   ],
+   "Well of Many Worlds": [
+    "Well of Many Worlds"
+   ]
+  }
+ },
+ "spells": {
+  "0": [
+   "Acid Splash",
+   "Chill Touch",
+   "Dancing Lights",
+   "Druidcraft",
+   "Eldritch Blast",
+   "Elementalism",
+   "Fire Bolt",
+   "Guidance",
+   "Light",
+   "Mage Hand",
+   "Mending",
+   "Message",
+   "Minor Illusion",
+   "Poison Spray",
+   "Prestidigitation",
+   "Produce Flame",
+   "Ray of Frost",
+   "Resistance",
+   "Sacred Flame",
+   "Shillelagh",
+   "Shocking Grasp",
+   "Sorcerous Burst",
+   "Spare the Dying",
+   "Starry Wisp",
+   "Thaumaturgy",
+   "True Strike",
+   "Vicious Mockery"
+  ],
+  "1": [
+   "Alarm",
+   "Animal Friendship",
+   "Bane",
+   "Bless",
+   "Burning Hands",
+   "Charm Person",
+   "Chromatic Orb",
+   "Color Spray",
+   "Command",
+   "Comprehend Languages",
+   "Create or Destroy Water",
+   "Cure Wounds",
+   "Detect Evil and Good",
+   "Detect Magic",
+   "Detect Poison and Disease",
+   "Disguise Self",
+   "Dissonant Whispers",
+   "Divine Favor",
+   "Divine Smite",
+   "Ensnaring Strike",
+   "Entangle",
+   "Expeditious Retreat",
+   "Faerie Fire",
+   "False Life",
+   "Feather Fall",
+   "Find Familiar",
+   "Floating Disk",
+   "Fog Cloud",
+   "Goodberry",
+   "Grease",
+   "Guiding Bolt",
+   "Healing Word",
+   "Hellish Rebuke",
+   "Heroism",
+   "Hex",
+   "Hideous Laughter",
+   "Hunter's Mark",
+   "Ice Knife",
+   "Identify",
+   "Illusory Script",
+   "Inflict Wounds",
+   "Jump",
+   "Longstrider",
+   "Mage Armor",
+   "Magic Missile",
+   "Protection from Evil and Good",
+   "Purify Food and Drink",
+   "Ray of Sickness",
+   "Sanctuary",
+   "Searing Smite",
+   "Shield",
+   "Shield of Faith",
+   "Silent Image",
+   "Sleep",
+   "Speak with Animals",
+   "Thunderwave",
+   "Unseen Servant"
+  ],
+  "2": [
+   "Acid Arrow",
+   "Aid",
+   "Alter Self",
+   "Animal Messenger",
+   "Arcane Lock",
+   "Arcane Vigor",
+   "Arcanist's Magic Aura",
+   "Augury",
+   "Barkskin",
+   "Blindness/Deafness",
+   "Blur",
+   "Calm Emotions",
+   "Continual Flame",
+   "Darkness",
+   "Darkvision",
+   "Detect Thoughts",
+   "Dragon's Breath",
+   "Enhance Ability",
+   "Enlarge/Reduce",
+   "Enthrall",
+   "Find Steed",
+   "Find Traps",
+   "Flame Blade",
+   "Flaming Sphere",
+   "Gentle Repose",
+   "Gust of Wind",
+   "Heat Metal",
+   "Hold Person",
+   "Invisibility",
+   "Knock",
+   "Lesser Restoration",
+   "Levitate",
+   "Locate Animals or Plants",
+   "Locate Object",
+   "Magic Mouth",
+   "Magic Weapon",
+   "Mind Spike",
+   "Mirror Image",
+   "Misty Step",
+   "Moonbeam",
+   "Pass without Trace",
+   "Phantasmal Force",
+   "Prayer of Healing",
+   "Protection from Poison",
+   "Ray of Enfeeblement",
+   "Rope Trick",
+   "Scorching Ray",
+   "See Invisibility",
+   "Shatter",
+   "Shining Smite",
+   "Silence",
+   "Spider Climb",
+   "Spike Growth",
+   "Spiritual Weapon",
+   "Suggestion",
+   "Warding Bond",
+   "Web",
+   "Zone of Truth"
+  ],
+  "3": [
+   "Animate Dead",
+   "Beacon of Hope",
+   "Bestow Curse",
+   "Blink",
+   "Call Lightning",
+   "Clairvoyance",
+   "Conjure Animals",
+   "Counterspell",
+   "Create Food and Water",
+   "Daylight",
+   "Dispel Magic",
+   "Fear",
+   "Fireball",
+   "Fly",
+   "Gaseous Form",
+   "Glyph of Warding",
+   "Haste",
+   "Hypnotic Pattern",
+   "Lightning Bolt",
+   "Magic Circle",
+   "Major Image",
+   "Mass Healing Word",
+   "Meld into Stone",
+   "Nondetection",
+   "Phantom Steed",
+   "Plant Growth",
+   "Protection from Energy",
+   "Remove Curse",
+   "Revivify",
+   "Sending",
+   "Sleet Storm",
+   "Slow",
+   "Speak with Dead",
+   "Speak with Plants",
+   "Spirit Guardians",
+   "Stinking Cloud",
+   "Tiny Hut",
+   "Tongues",
+   "Vampiric Touch",
+   "Water Breathing",
+   "Water Walk",
+   "Wind Wall"
+  ],
+  "4": [
+   "Arcane Eye",
+   "Aura of Life",
+   "Banishment",
+   "Black Tentacles",
+   "Blight",
+   "Charm Monster",
+   "Compulsion",
+   "Confusion",
+   "Conjure Minor Elementals",
+   "Conjure Woodland Beings",
+   "Control Water",
+   "Death Ward",
+   "Dimension Door",
+   "Divination",
+   "Dominate Beast",
+   "Fabricate",
+   "Faithful Hound",
+   "Fire Shield",
+   "Freedom of Movement",
+   "Giant Insect",
+   "Greater Invisibility",
+   "Guardian of Faith",
+   "Hallucinatory Terrain",
+   "Ice Storm",
+   "Locate Creature",
+   "Phantasmal Killer",
+   "Polymorph",
+   "Private Sanctum",
+   "Resilient Sphere",
+   "Secret Chest",
+   "Stone Shape",
+   "Stoneskin",
+   "Vitriolic Sphere",
+   "Wall of Fire"
+  ],
+  "5": [
+   "Animate Objects",
+   "Antilife Shell",
+   "Arcane Hand",
+   "Awaken",
+   "Cloudkill",
+   "Commune",
+   "Commune with Nature",
+   "Cone of Cold",
+   "Conjure Elemental",
+   "Contact Other Plane",
+   "Contagion",
+   "Creation",
+   "Dispel Evil and Good",
+   "Dominate Person",
+   "Dream",
+   "Flame Strike",
+   "Geas",
+   "Greater Restoration",
+   "Hallow",
+   "Hold Monster",
+   "Insect Plague",
+   "Legend Lore",
+   "Mass Cure Wounds",
+   "Mislead",
+   "Modify Memory",
+   "Passwall",
+   "Planar Binding",
+   "Raise Dead",
+   "Reincarnate",
+   "Scrying",
+   "Seeming",
+   "Summon Dragon",
+   "Telekinesis",
+   "Telepathic Bond",
+   "Teleportation Circle",
+   "Tree Stride",
+   "Wall of Force",
+   "Wall of Stone"
+  ],
+  "6": [
+   "Blade Barrier",
+   "Chain Lightning",
+   "Circle of Death",
+   "Conjure Fey",
+   "Contingency",
+   "Create Undead",
+   "Disintegrate",
+   "Eyebite",
+   "Find the Path",
+   "Flesh to Stone",
+   "Forbiddance",
+   "Freezing Sphere",
+   "Globe of Invulnerability",
+   "Guards and Wards",
+   "Harm",
+   "Heal",
+   "Heroes' Feast",
+   "Instant Summons",
+   "Irresistible Dance",
+   "Magic Jar",
+   "Mass Suggestion",
+   "Move Earth",
+   "Planar Ally",
+   "Programmed Illusion",
+   "Sunbeam",
+   "Transport via Plants",
+   "True Seeing",
+   "Wall of Ice",
+   "Wall of Thorns",
+   "Wind Walk",
+   "Word of Recall"
+  ],
+  "7": [
+   "Arcane Sword",
+   "Conjure Celestial",
+   "Delayed Blast Fireball",
+   "Divine Word",
+   "Etherealness",
+   "Finger of Death",
+   "Fire Storm",
+   "Forcecage",
+   "Magnificent Mansion",
+   "Mirage Arcane",
+   "Plane Shift",
+   "Prismatic Spray",
+   "Project Image",
+   "Regenerate",
+   "Resurrection",
+   "Reverse Gravity",
+   "Sequester",
+   "Simulacrum",
+   "Symbol",
+   "Teleport"
+  ],
+  "8": [
+   "Animal Shapes",
+   "Antimagic Field",
+   "Antipathy/Sympathy",
+   "Befuddlement",
+   "Clone",
+   "Control Weather",
+   "Demiplane",
+   "Dominate Monster",
+   "Earthquake",
+   "Glibness",
+   "Holy Aura",
+   "Incendiary Cloud",
+   "Maze",
+   "Mind Blank",
+   "Power Word Stun",
+   "Sunburst",
+   "Tsunami"
+  ],
+  "9": [
+   "Astral Projection",
+   "Foresight",
+   "Gate",
+   "Imprisonment",
+   "Mass Heal",
+   "Meteor Swarm",
+   "Power Word Heal",
+   "Power Word Kill",
+   "Prismatic Wall",
+   "Shapechange",
+   "Storm of Vengeance",
+   "Time Stop",
+   "True Polymorph",
+   "True Resurrection",
+   "Weird",
+   "Wish"
+  ]
+ }
+}
